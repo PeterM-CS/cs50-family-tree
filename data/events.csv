@@ -1,0 +1,1241 @@
+person_key,type,day,month,year,place_name,details,date_precision
+dad:2,BIRTH,21,8,1945,Beloveža,,EXACT
+dad:3,BIRTH,26,6,1947,Hanušovce nad Topľou,,EXACT
+dad:4,BIRTH,13,3,1916,Beloveža,,EXACT
+dad:5,BIRTH,14,4,1919,Beloveža,,EXACT
+dad:4,DEATH,,,1944,,,YEAR_ONLY
+dad:5,DEATH,,,1976,,,YEAR_ONLY
+dad:6,BIRTH,15,1,1917,Beloveža,,EXACT
+dad:7,BIRTH,5,1,1920,Beloveža,,EXACT
+dad:6,DEATH,20,8,1953,Bardejov,,EXACT
+dad:7,DEATH,,,2015,,,YEAR_ONLY
+dad:8,BIRTH,15,7,1879,Beloveža,,EXACT
+dad:9,BIRTH,12,5,1880,Beloveža,,EXACT
+dad:8,DEATH,,,,po r. 1916,Could not parse date,UNKNOWN
+dad:9,DEATH,,,,po r. 1916,Could not parse date,UNKNOWN
+dad:10,BIRTH,19,7,1875,Beloveža,,EXACT
+dad:11,BIRTH,15,4,1879,Beloveža,,EXACT
+dad:12,BIRTH,27,9,1888,Beloveža,,EXACT
+dad:13,BIRTH,20,4,1890,Beloveža,,EXACT
+dad:14,BIRTH,27,12,1888,Beloveža,,EXACT
+dad:15,BIRTH,14,1,1894,Beloveža,,EXACT
+dad:16,BIRTH,25,9,1839,Beloveža,,EXACT
+dad:17,BIRTH,24,12,1843,Beloveža,,EXACT
+dad:16,DEATH,24,3,1899,/ 62 r. Beloveža,,EXACT
+dad:17,DEATH,30,3,1886,/ 40 r. Beloveža,,EXACT
+dad:18,BIRTH,17,5,1850,Beloveža,,EXACT
+dad:19,BIRTH,12,10,1855,Beloveža,,EXACT
+dad:18,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:19,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:20,BIRTH,29,9,1833,Beloveža,,EXACT
+dad:21,BIRTH,23,6,1833,Beloveža,,EXACT
+dad:20,DEATH,,,,13. 1. 1897/ 64 r. Beloveža,Could not parse date,UNKNOWN
+dad:21,DEATH,,,,po r. 1891,Could not parse date,UNKNOWN
+dad:22,BIRTH,4,6,1843,Beloveža,,EXACT
+dad:23,BIRTH,,,,cca 1849,Could not parse date,UNKNOWN
+dad:22,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:23,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:24,BIRTH,4,4,1850,Beloveža,,EXACT
+dad:25,BIRTH,9,10,1858,Beloveža,,EXACT
+dad:24,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:25,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:26,BIRTH,30,3,1855,Beloveža,,EXACT
+dad:27,BIRTH,6,1,1863,Beloveža,,EXACT
+dad:26,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:27,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:28,BIRTH,14,3,1849,Beloveža,,EXACT
+dad:29,BIRTH,26,5,1854,Beloveža,,EXACT
+dad:28,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:29,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:30,BIRTH,7,11,1861,Beloveža,,EXACT
+dad:31,BIRTH,29,3,1866,Beloveža,,EXACT
+dad:30,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:31,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:32,BIRTH,20,6,1811,Beloveža,,EXACT
+dad:33,BIRTH,,,,cca 1817,Could not parse date,UNKNOWN
+dad:32,DEATH,,,,7. 11. 1871/ 60 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:33,DEATH,,,,6. 5. 1881/ 64 r. Beloveža,Could not parse date,UNKNOWN
+dad:36,BIRTH,,,,cca 1820 – 1823,Could not parse date,UNKNOWN
+dad:37,BIRTH,6,2,1830,Beloveža,,EXACT
+dad:36,DEATH,,,,8. 5. 1864/ 41 r. Beloveža,Could not parse date,UNKNOWN
+dad:37,DEATH,,,,24. 2. 1861/ 32 r. Beloveža,Could not parse date,UNKNOWN
+dad:38,DEATH,,,,r. 1855 – 1906 neg.,Could not parse date,UNKNOWN
+dad:39,DEATH,,,,r. 1855 – 1906 neg.,Could not parse date,UNKNOWN
+dad:40,BIRTH,27,8,1795,Beloveža,,EXACT
+dad:41,BIRTH,,,,október 1801 Beloveža,Could not parse date,UNKNOWN
+dad:40,DEATH,,,,12. 8. 1868/ 73 r. Beloveža,Could not parse date,UNKNOWN
+dad:41,DEATH,,,,21. 11. 1858/ 56 r. Beloveža,Could not parse date,UNKNOWN
+dad:42,BIRTH,,,,cca 1795,Could not parse date,UNKNOWN
+dad:43,BIRTH,,,,cca 1803,Could not parse date,UNKNOWN
+dad:42,DEATH,,,,11. 2. 1865/ 70 r. Beloveža,Could not parse date,UNKNOWN
+dad:43,DEATH,,,,16. 4. 1883/ 80 r. Beloveža,Could not parse date,UNKNOWN
+dad:44,BIRTH,,,,cca 1799,Could not parse date,UNKNOWN
+dad:45,BIRTH,4,12,1808,Beloveža,,EXACT
+dad:44,DEATH,,,,8. 6. 1879/ 80 r. Beloveža,Could not parse date,UNKNOWN
+dad:45,DEATH,,,,r. 1849 – 1906 neg.,Could not parse date,UNKNOWN
+dad:48,BIRTH,5,2,1822,Beloveža,,EXACT
+dad:49,BIRTH,12,7,1827,Beloveža,,EXACT
+dad:48,DEATH,,,,24. 7. 1894/ 73 r. Beloveža,Could not parse date,UNKNOWN
+dad:49,DEATH,,,,28. 12. 1878/ 51 r. Beloveža,Could not parse date,UNKNOWN
+dad:50,BIRTH,6,9,1829,Beloveža,,EXACT
+dad:51,BIRTH,20,1,1837,Beloveža,,EXACT
+dad:50,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:51,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:52,BIRTH,10,9,1830,Beloveža,,EXACT
+dad:53,BIRTH,12,12,1823,Beloveža,,EXACT
+dad:52,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:53,DEATH,,,,20. 11. 1885/ 69 r. Beloveža,Could not parse date,UNKNOWN
+dad:54,BIRTH,27,9,1838,Bardejov,,EXACT
+dad:55,BIRTH,13,12,1838,Beloveža,,EXACT
+dad:54,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:55,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:56,BIRTH,14,10,1811,Beloveža,,EXACT
+dad:56,DEATH,,,,6. 2. 1871/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:57,DEATH,,,,r. 1849 – 1906 neg.,Could not parse date,UNKNOWN
+dad:58,BIRTH,5,2,1822,Beloveža,,EXACT
+dad:59,BIRTH,12,7,1827,Beloveža,,EXACT
+dad:58,DEATH,,,,24. 7. 1894/ 73 r. Beloveža,Could not parse date,UNKNOWN
+dad:59,DEATH,,,,28. 12. 1878/ 51 r. Beloveža,Could not parse date,UNKNOWN
+dad:60,BIRTH,30,7,1811,Beloveža,,EXACT
+dad:61,BIRTH,7,11,1819,Beloveža,,EXACT
+dad:60,DEATH,,,,16. 1. 1880/ 69 r. Beloveža,Could not parse date,UNKNOWN
+dad:61,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:62,BIRTH,14,2,1830,Beloveža,,EXACT
+dad:63,BIRTH,20,9,1831,Beloveža,,EXACT
+dad:62,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:63,DEATH,,,,31. 8. 1873/ 42 r. Beloveža,Could not parse date,UNKNOWN
+dad:64,BIRTH,9,6,1788,Beloveža,,EXACT
+dad:65,BIRTH,20,5,1788,Beloveža,,EXACT
+dad:64,DEATH,,,,28. 9. 1847/ 65 r. Beloveža,Could not parse date,UNKNOWN
+dad:65,DEATH,,,,23. 3. 1841/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:72,BIRTH,,,,cca 1793,Could not parse date,UNKNOWN
+dad:72,DEATH,,,,r. 1827 – 1847 neg. vd.,Could not parse date,UNKNOWN
+dad:73,DEATH,,,,25. 8. 1847/ 54 r. Beloveža,Could not parse date,UNKNOWN
+dad:74,BIRTH,,,,cca 1784,Could not parse date,UNKNOWN
+dad:74,DEATH,,,,23. 9. 1839/ 55 r. Beloveža,Could not parse date,UNKNOWN
+dad:75,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+dad:80,BIRTH,,,,cca 1752,Could not parse date,UNKNOWN
+dad:81,BIRTH,,,,cca 1752,Could not parse date,UNKNOWN
+dad:80,DEATH,,,,9. 1. 1828/ 76 r. Beloveža,Could not parse date,UNKNOWN
+dad:81,DEATH,,,,1. 1. 1832/ 80 r. Beloveža,Could not parse date,UNKNOWN
+dad:82,BIRTH,21,12,1775,Beloveža,,EXACT
+dad:82,DEATH,,,1814,,,YEAR_ONLY
+dad:83,DEATH,,,,5. 7. 1819/ 42 r. Beloveža,Could not parse date,UNKNOWN
+dad:90,BIRTH,13,8,1783,Beloveža,,EXACT
+dad:91,BIRTH,,,,cca 1772,Could not parse date,UNKNOWN
+dad:90,DEATH,,,,1. 12. 1837/ 56 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:91,DEATH,,,,31. 8. 1844/ 72 r. Beloveža,Could not parse date,UNKNOWN
+dad:96,BIRTH,20,5,1789,Beloveža,,EXACT
+dad:97,BIRTH,20,4,1791,Beloveža,,EXACT
+dad:96,DEATH,,,,12. 11. 1844/ 50 r. Beloveža,Could not parse date,UNKNOWN
+dad:97,DEATH,,,,21. 6. 1851/ 53 r. Beloveža,Could not parse date,UNKNOWN
+dad:98,BIRTH,27,12,1789,Beloveža,,EXACT
+dad:99,BIRTH,25,9,1796,Beloveža,,EXACT
+dad:98,DEATH,25,12,1865,/88 r. Beloveža,,EXACT
+dad:99,DEATH,,,,24. 7. 1863/ 67 r. Beloveža,Could not parse date,UNKNOWN
+dad:100,BIRTH,,,,cca 1787,Could not parse date,UNKNOWN
+dad:101,BIRTH,,,,cca 1778,Could not parse date,UNKNOWN
+dad:100,DEATH,,,,16. 11. 1847/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:101,DEATH,,,,24. 3. 1850/ 72 r. Beloveža,Could not parse date,UNKNOWN
+dad:102,BIRTH,,,,Ortuťová (?),Could not parse date,UNKNOWN
+dad:102,DEATH,,,1837,– 1906 neg.,,YEAR_ONLY
+dad:103,DEATH,,,,28. 1. 1877/ 70 r. Beloveža,Could not parse date,UNKNOWN
+dad:104,BIRTH,7,11,1805,Beloveža,,EXACT
+dad:105,BIRTH,15,10,1805,Beloveža,,EXACT
+dad:104,DEATH,,,,14. 5. 1890/ 74 r. Beloveža,Could not parse date,UNKNOWN
+dad:105,DEATH,,,,4. 11. 1839/ 32 r. Beloveža,Could not parse date,UNKNOWN
+dad:106,BIRTH,,,,cca 1787,Could not parse date,UNKNOWN
+dad:107,BIRTH,,,,cca 1799,Could not parse date,UNKNOWN
+dad:106,DEATH,,,,10. 1. 1845/ 58 r. Beloveža,Could not parse date,UNKNOWN
+dad:107,DEATH,,,,12. 10. 1827/ 28 r. Beloveža,Could not parse date,UNKNOWN
+dad:108,BIRTH,21,4,1806,Bardejov,,EXACT
+dad:109,BIRTH,3,12,1809,Bardejov,,EXACT
+dad:108,DEATH,,,,8. 5. 1843/ 33 r. Bardejov,Could not parse date,UNKNOWN
+dad:109,DEATH,,,,r. 1843 – 1895 neg.,Could not parse date,UNKNOWN
+dad:110,BIRTH,6,5,1789,Beloveža,,EXACT
+dad:111,BIRTH,,,,jún 1802 Beloveža,Could not parse date,UNKNOWN
+dad:110,DEATH,,,,22. 2. 1856/ 67 r. Beloveža,Could not parse date,UNKNOWN
+dad:111,DEATH,,,,25. 3. 1870/ 68 r. Beloveža,Could not parse date,UNKNOWN
+dad:112,BIRTH,,,,cca 1765,Could not parse date,UNKNOWN
+dad:113,BIRTH,,,,cca 1773,Could not parse date,UNKNOWN
+dad:112,DEATH,,,,24. 4. 1839/ 72 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:113,DEATH,,,,26. 12. 1841/ 68 r. Beloveža,Could not parse date,UNKNOWN
+dad:116,BIRTH,20,5,1789,Beloveža,,EXACT
+dad:117,BIRTH,,,,cca 1797,Could not parse date,UNKNOWN
+dad:116,DEATH,,,,12. 11. 1844/ 50 r. Beloveža,Could not parse date,UNKNOWN
+dad:117,DEATH,,,,21. 6. 1850/ 53 r. Beloveža,Could not parse date,UNKNOWN
+dad:120,BIRTH,13,8,1783,Beloveža,,EXACT
+dad:121,BIRTH,,,,cca 1772,Could not parse date,UNKNOWN
+dad:120,DEATH,,,,1. 12. 1837/ 56 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:121,DEATH,,,,31. 8. 1844/ 72 r. Beloveža,Could not parse date,UNKNOWN
+dad:122,DEATH,,,,r. 1819 – 1906 neg.,Could not parse date,UNKNOWN
+dad:123,DEATH,,,,r. 1819 – 1906 neg.,Could not parse date,UNKNOWN
+dad:124,BIRTH,10,10,1806,Beloveža,,EXACT
+dad:125,BIRTH,,,,cca 1798,Could not parse date,UNKNOWN
+dad:124,DEATH,,,,7. 3. 1880/ 74 r. Beloveža,Could not parse date,UNKNOWN
+dad:125,DEATH,,,,26. 11. 1854/ 56 r. Beloveža,Could not parse date,UNKNOWN
+dad:126,BIRTH,27,8,1795,Beloveža,,EXACT
+dad:127,BIRTH,,,,október 1801 Beloveža,Could not parse date,UNKNOWN
+dad:126,DEATH,,,,12. 8. 1868/ 73 r. Beloveža,Could not parse date,UNKNOWN
+dad:127,DEATH,,,,21. 11. 1858/ 56 r. Beloveža,Could not parse date,UNKNOWN
+dad:128,DEATH,,,,r. 1797 – 1850 neg.,Could not parse date,UNKNOWN
+dad:129,DEATH,,,,r. 1797 – 1850 neg.,Could not parse date,UNKNOWN
+dad:130,BIRTH,,,,pred r. 1754,Could not parse date,UNKNOWN
+dad:131,BIRTH,,,,pred r. 1754,Could not parse date,UNKNOWN
+dad:130,DEATH,27,8,1803,Beloveža vd.,,EXACT
+dad:131,DEATH,,,,23. 2. 1828/ 70 r. Beloveža,Could not parse date,UNKNOWN
+dad:166,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:167,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:166,DEATH,,,,1. 12. 1818/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:167,DEATH,,,,22. 2. 1787/ vek neuvedený Beloveža,Could not parse date,UNKNOWN
+dad:192,BIRTH,12,11,1761,Beloveža,,EXACT
+dad:192,DEATH,,,,3. 3. 1831/ 70 r. Beloveža,Could not parse date,UNKNOWN
+dad:193,DEATH,,,,r. 1807 – 1860 neg.,Could not parse date,UNKNOWN
+dad:194,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:194,DEATH,,,,r. 1791 – 1871 neg.,Could not parse date,UNKNOWN
+dad:195,DEATH,,,,r. 1791 – 1871 neg.,Could not parse date,UNKNOWN
+dad:198,BIRTH,6,6,1769,Beloveža,,EXACT
+dad:199,BIRTH,,,,cca 1763,Could not parse date,UNKNOWN
+dad:198,DEATH,,,,24. 11. 1829/ 67 r. Beloveža,Could not parse date,UNKNOWN
+dad:199,DEATH,,,,12. 1. 1823/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:208,BIRTH,,,,cca 1774,Could not parse date,UNKNOWN
+dad:209,BIRTH,29,1,1783,Beloveža,,EXACT
+dad:208,DEATH,,,,29. 12. 1850/ 76 r. Beloveža,Could not parse date,UNKNOWN
+dad:209,DEATH,,,,14. 11. 1840/ 52 r. Beloveža,Could not parse date,UNKNOWN
+dad:210,BIRTH,10,6,1778,Beloveža,,EXACT
+dad:211,BIRTH,20,3,1782,Beloveža,,EXACT
+dad:210,DEATH,,,,r. 1809 – 1870 neg.,Could not parse date,UNKNOWN
+dad:211,DEATH,,,,r. 1809 – 1870 neg.,Could not parse date,UNKNOWN
+dad:218,BIRTH,,,,cca 1765,Could not parse date,UNKNOWN
+dad:219,BIRTH,,,,cca 1774,Could not parse date,UNKNOWN
+dad:218,DEATH,,,,24. 4. 1843/ 78 r. Bardejov vd.,Could not parse date,UNKNOWN
+dad:219,DEATH,,,,21. 5. 1844/ 70 r. Bardejov,Could not parse date,UNKNOWN
+dad:220,BIRTH,,,,cca 1763,Could not parse date,UNKNOWN
+dad:220,DEATH,,,,r. 1798 – 1850 nrg.,Could not parse date,UNKNOWN
+dad:221,DEATH,,,,30. 1. 1823/ 60 r. Beloveža,Could not parse date,UNKNOWN
+dad:222,BIRTH,,,,cca 1753,Could not parse date,UNKNOWN
+dad:222,DEATH,,,,pred r. 1833 vd.,Could not parse date,UNKNOWN
+dad:223,DEATH,,,,14. 8. 1833/ 80 Beloveža,Could not parse date,UNKNOWN
+dad:232,BIRTH,12,11,1761,Beloveža,,EXACT
+dad:232,DEATH,,,,3. 3. 1831/ 70 r. Beloveža,Could not parse date,UNKNOWN
+dad:233,DEATH,,,,r. 1807 – 1860 neg.,Could not parse date,UNKNOWN
+dad:240,BIRTH,,,,pred r. 1750,Could not parse date,UNKNOWN
+dad:241,BIRTH,4,2,1755,Beloveža,,EXACT
+dad:240,DEATH,,,,9. 1. 1828/ 76 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:241,DEATH,,,,1. 1. 1832/ 80 r. Beloveža,Could not parse date,UNKNOWN
+dad:248,BIRTH,,,,cca 1774,Could not parse date,UNKNOWN
+dad:249,BIRTH,21,4,1784,Beloveža,,EXACT
+dad:248,DEATH,,,,29. 12. 1850/ 76 r. Beloveža vd.,Could not parse date,UNKNOWN
+dad:249,DEATH,,,,26. 1. 1857/ 74 r. Beloveža,Could not parse date,UNKNOWN
+dad:254,BIRTH,21,12,1775,Beloveža,,EXACT
+dad:254,DEATH,,,1814,,,YEAR_ONLY
+dad:255,DEATH,,,,5. 7. 1819/ 42 r. Beloveža,Could not parse date,UNKNOWN
+dad:384,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:385,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:384,DEATH,,,,20. 4. 1783/ vek neuvedený Beloveža,Could not parse date,UNKNOWN
+dad:385,DEATH,,,,r. 1761 – 1831 neg.,Could not parse date,UNKNOWN
+dad:418,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:419,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:418,DEATH,,,,r. 1787 – 1840 neg. vd.,Could not parse date,UNKNOWN
+dad:419,DEATH,,,,18. 8. 1841/ 96 r. Beloveža,Could not parse date,UNKNOWN
+dad:420,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:421,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:420,DEATH,,,,5. 2. 1823/ 67 r. Beloveža,Could not parse date,UNKNOWN
+dad:421,DEATH,,,,r. 1753 – 1850 neg.,Could not parse date,UNKNOWN
+dad:422,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:423,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:422,DEATH,,,,12. 12. 1795/ vek neuvedený Beloveža,Could not parse date,UNKNOWN
+dad:423,DEATH,,,,r. 1782 – 1850 neg.,Could not parse date,UNKNOWN
+dad:498,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:499,BIRTH,,,,pred r. 1753,Could not parse date,UNKNOWN
+dad:498,DEATH,,,,13. 10. 1797/ vek neuvedený Beloveža,Could not parse date,UNKNOWN
+dad:499,DEATH,,,,r. 1787 – 1850 neg.,Could not parse date,UNKNOWN
+dad:996,BIRTH,21,1,1774,Maria,,EXACT
+dad:996,DEATH,13,10,1797,Mikula Katanik,,EXACT
+mom:2,BIRTH,4,2,1948,Bratislava,,EXACT
+mom:3,BIRTH,16,9,1951,BA – Vajnory,,EXACT
+mom:4,BIRTH,21,2,1918,Vajnory,,EXACT
+mom:5,BIRTH,23,10,1918,Vajnory,,EXACT
+mom:6,BIRTH,8,4,1920,Chorvátsky Grob,,EXACT
+mom:7,BIRTH,4,12,1927,Rohovce,,EXACT
+mom:6,DEATH,2,9,2001,Bratislava – Nové Mesto,,EXACT
+mom:7,DEATH,20,7,2013,Bratislava – Nové Mesto,,EXACT
+mom:8,BIRTH,,,,cca. 1882,Could not parse date,UNKNOWN
+mom:9,BIRTH,17,10,1889,Vajnory č. d. 44,,EXACT
+mom:10,BIRTH,17,2,1866,Vajnory,,EXACT
+mom:11,BIRTH,14,8,1879,Vajnory,,EXACT
+mom:10,DEATH,19,1,1955,Vajnory,,EXACT
+mom:12,BIRTH,30,10,1885,Vajnory,,EXACT
+mom:13,BIRTH,8,9,1888,Chorvátsky Grob č. d. 124,,EXACT
+mom:12,DEATH,20,6,1961,Bratislava,,EXACT
+mom:13,DEATH,15,12,1951,Bratislava,,EXACT
+mom:14,BIRTH,12,10,1895,Gabčíkovo,,EXACT
+mom:15,BIRTH,20,2,1899,Holice,,EXACT
+mom:14,DEATH,,,1975,,,YEAR_ONLY
+mom:16,BIRTH,6,3,1858,Vajnory,,EXACT
+mom:17,BIRTH,13,4,1858,Vajnory,,EXACT
+mom:18,BIRTH,15,4,1862,Vajnory,,EXACT
+mom:19,BIRTH,22,5,1862,Vajnory,,EXACT
+mom:18,DEATH,,,,9. 12. 1898/ 37 r. Vajnory č. d. 44,Could not parse date,UNKNOWN
+mom:20,BIRTH,9,11,1827,Vajnory,,EXACT
+mom:21,BIRTH,2,11,1832,Vajnory,,EXACT
+mom:20,DEATH,,,,6. 9. 1915/ 88 r. Vajnory č. d. 148,Could not parse date,UNKNOWN
+mom:21,DEATH,,,,29. 6. 1903/ 70 r. Vajnory č. d. 149,Could not parse date,UNKNOWN
+mom:22,BIRTH,7,7,1850,Vajnory,,EXACT
+mom:23,BIRTH,25,8,1855,Vajnory,,EXACT
+mom:24,BIRTH,23,6,1857,Vajnory,,EXACT
+mom:25,BIRTH,27,8,1858,Chorvátsky Grob č. d. 110,,EXACT
+mom:24,DEATH,,,,r. 1915 – 1931 neg. Vajnory,Could not parse date,UNKNOWN
+mom:25,DEATH,,,,13. 11. 1915/ 57 r. Vajnory,Could not parse date,UNKNOWN
+mom:26,BIRTH,26,10,1840,Chorvátsky Grob č. d. 124,,EXACT
+mom:27,BIRTH,4,5,1851,Dolná Streda,,EXACT
+mom:28,BIRTH,8,11,1843,Gabčíkovo,,EXACT
+mom:29,BIRTH,21,7,1854,Gabčíkovo,,EXACT
+mom:28,DEATH,,,,po r. 1895,Could not parse date,UNKNOWN
+mom:29,DEATH,,,,po r. 1895,Could not parse date,UNKNOWN
+mom:30,BIRTH,18,1,1878,Szany,,EXACT
+mom:31,BIRTH,15,9,1878,Blatná na Ostrove,,EXACT
+mom:32,BIRTH,19,11,1823,Vajnory,,EXACT
+mom:33,BIRTH,7,2,1825,Vajnory,,EXACT
+mom:32,DEATH,,,,14. 8. 1868/ 45 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:33,DEATH,,,,19. 2. 1899/ 74 r. Vajnory č. d. 4,Could not parse date,UNKNOWN
+mom:34,BIRTH,17,2,1831,Vajnory,,EXACT
+mom:35,BIRTH,28,3,1833,Vajnory,,EXACT
+mom:34,DEATH,,,,28. 3. 1881/ 53 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:35,DEATH,,,,5. 8. 1893/ 60 r. Vajnory č. d. 4,Could not parse date,UNKNOWN
+mom:36,BIRTH,18,9,1828,Vajnory,,EXACT
+mom:37,BIRTH,1,11,1835,Vajnory,,EXACT
+mom:36,DEATH,,,,6. 7. 1902/ 74 r. Vajnory č. d. 169 vd.,Could not parse date,UNKNOWN
+mom:37,DEATH,,,,9. 2. 1904/ 69 r. Vajnory č. d. 169,Could not parse date,UNKNOWN
+mom:38,BIRTH,27,9,1834,Vajnory,,EXACT
+mom:39,BIRTH,28,8,1836,Vajnory,,EXACT
+mom:38,DEATH,,,,5. 10. 1902/ 68 r. Vajnory č. d. 44 vd.,Could not parse date,UNKNOWN
+mom:39,DEATH,,,,31. 10. 1911/ 76 r. Vajnory č. d. 41,Could not parse date,UNKNOWN
+mom:40,BIRTH,28,8,1792,Vajnory,,EXACT
+mom:41,BIRTH,29,12,1794,Vajnory,,EXACT
+mom:40,DEATH,,,,25. 5. 1851/ 59 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:41,DEATH,,,,29. 3. 1869/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:42,BIRTH,16,8,1799,Vajnory,,EXACT
+mom:43,BIRTH,27,7,1809,Vajnory,,EXACT
+mom:42,DEATH,,,,3. 6. 1873/ 74 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:43,DEATH,,,,27. 7. 1879/ 69 r. Vajnory,Could not parse date,UNKNOWN
+mom:44,BIRTH,7,11,1813,Vajnory,,EXACT
+mom:45,BIRTH,16,12,1825,Vajnory,,EXACT
+mom:44,DEATH,,,,5. 3. 1880/ vek neuvedený Vajnory,Could not parse date,UNKNOWN
+mom:45,DEATH,,,,7. 12. 1911/ 86 r. Vajnory,Could not parse date,UNKNOWN
+mom:46,BIRTH,30,7,1825,Vajnory,,EXACT
+mom:47,BIRTH,6,4,1825,Vajnory,,EXACT
+mom:46,DEATH,,,,2. 10. 1864/ 47 r. Vajnory,Could not parse date,UNKNOWN
+mom:47,DEATH,,,,29. 10. 1902/ 77 r. Vajnory,Could not parse date,UNKNOWN
+mom:48,BIRTH,,,,cca 1805,Could not parse date,UNKNOWN
+mom:49,BIRTH,9,10,1810,Vajnory,,EXACT
+mom:48,DEATH,,,,13. 9. 1857/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:49,DEATH,,,,po r. 1911,Could not parse date,UNKNOWN
+mom:50,BIRTH,30,8,1812,Chorvátsky Grob,,EXACT
+mom:51,BIRTH,21,1,1824,Slovenský Grob,,EXACT
+mom:50,DEATH,,,,28. 9. 1866/ 54 r. Chorv. Grob č. d. 110 vd.,Could not parse date,UNKNOWN
+mom:51,DEATH,,,,18. 6. 1891/ 64 r. Chorv. Grob,Could not parse date,UNKNOWN
+mom:52,BIRTH,,,,cca. 1790 Bohemia = Česko,Could not parse date,UNKNOWN
+mom:53,BIRTH,18,2,1810,Svätý Jur,,EXACT
+mom:52,DEATH,,,,3. 9. 1868/ 78 r. Chorvátsky Grob vd.,Could not parse date,UNKNOWN
+mom:53,DEATH,,,,11. 1. 1873/ 61 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:54,BIRTH,27,2,1819,Dolná Streda,,EXACT
+mom:55,BIRTH,9,3,1823,Sereď,,EXACT
+mom:54,DEATH,,,,po r. 1895,Could not parse date,UNKNOWN
+mom:55,DEATH,,,,po r. 1895,Could not parse date,UNKNOWN
+mom:56,BIRTH,26,1,1796,Gabčíkovo,,EXACT
+mom:57,BIRTH,20,9,1816,Gabčíkovo,,EXACT
+mom:56,DEATH,,,,16. 11. 1862/ 65 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:57,DEATH,,,,po r. 1902,Could not parse date,UNKNOWN
+mom:58,BIRTH,,,,cca 1816,Could not parse date,UNKNOWN
+mom:59,BIRTH,6,9,1813,Gabčíkovo,,EXACT
+mom:58,DEATH,,,,2. 7. 1902/ 86 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:59,DEATH,,,,21. 11. 1893/ 85 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:60,BIRTH,5,9,1841,Szany,,EXACT
+mom:61,BIRTH,24,7,1851,Szany,,EXACT
+mom:60,DEATH,,,,po r. 1903,Could not parse date,UNKNOWN
+mom:61,DEATH,,,,11. 7. 1891/ 38 r. Szany,Could not parse date,UNKNOWN
+mom:62,BIRTH,4,4,1850,Rovinka,,EXACT
+mom:63,BIRTH,22,12,1856,Blatná na Ostrove,,EXACT
+mom:62,DEATH,,,,po r. 1903,Could not parse date,UNKNOWN
+mom:63,DEATH,,,,po r. 1903,Could not parse date,UNKNOWN
+mom:64,BIRTH,13,9,1786,Vajnory č. d. 123,,EXACT
+mom:65,BIRTH,26,3,1803,Vajnory,,EXACT
+mom:64,DEATH,,,,12. 12. 1857/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:65,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:66,BIRTH,18,8,1800,Vajnory,,EXACT
+mom:67,BIRTH,7,8,1803,Vajnory,,EXACT
+mom:66,DEATH,,,,20. 8. 1873/ 74 r. Vajnory,Could not parse date,UNKNOWN
+mom:67,DEATH,,,,11. 10. 1868/ 66 r. Vajnory,Could not parse date,UNKNOWN
+mom:68,BIRTH,4,1,1791,Vajnory,,EXACT
+mom:69,BIRTH,23,1,1792,Vajnory,,EXACT
+mom:68,DEATH,,,,24. 10. 1855/ 64 r. Vajnory,Could not parse date,UNKNOWN
+mom:69,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:70,BIRTH,10,10,1811,Vajnory,,EXACT
+mom:71,BIRTH,10,1,1813,Vajnory,,EXACT
+mom:70,DEATH,,,,20. 8. 1881/ 69 r. Vajnory,Could not parse date,UNKNOWN
+mom:71,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:72,BIRTH,8,10,1792,Vajnory,,EXACT
+mom:73,BIRTH,20,9,1793,Vajnory,,EXACT
+mom:72,DEATH,,,,15. 7. 1861/ 67 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:73,DEATH,,,,23. 9. 1866/ 74 r. Vajnory,Could not parse date,UNKNOWN
+mom:74,BIRTH,18,11,1808,Vajnory,,EXACT
+mom:75,BIRTH,21,5,1811,Vajnory,,EXACT
+mom:74,DEATH,,,,13. 6. 1874/ 66 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:75,DEATH,,,,2. 10. 1889/ 84 r. Vajnory,Could not parse date,UNKNOWN
+mom:76,BIRTH,22,2,1810,Vajnory,,EXACT
+mom:77,BIRTH,18,2,1809,Vajnory,,EXACT
+mom:76,DEATH,,,,5. 12. 1872/ 64 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:77,DEATH,,,,27. 7. 1879/ 69 r. Vajnory,Could not parse date,UNKNOWN
+mom:78,BIRTH,14,10,1798,Vajnory,,EXACT
+mom:79,BIRTH,27,6,1800,Vajnory,,EXACT
+mom:78,DEATH,,,,5. 2. 1869/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:79,DEATH,,,,27. 12. 1881/ 82 r. Vajnory,Could not parse date,UNKNOWN
+mom:80,BIRTH,8,12,1755,Vajnory,,EXACT
+mom:81,BIRTH,3,4,1761,Vajnory,,EXACT
+mom:80,DEATH,,,,24. 2. 1804/ 49 r. Vajnory,Could not parse date,UNKNOWN
+mom:81,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:82,BIRTH,16,1,1754,Vajnory,,EXACT
+mom:83,BIRTH,8,9,1755,Vajnory,,EXACT
+mom:82,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:83,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:84,BIRTH,11,3,1777,Vajnory,,EXACT
+mom:85,BIRTH,24,9,1779,Vajnory,,EXACT
+mom:84,DEATH,,,,r. 1818 – 1850 chýba matrika,Could not parse date,UNKNOWN
+mom:85,DEATH,,,,r. 1818 – 1850 chýba matrika,Could not parse date,UNKNOWN
+mom:86,BIRTH,20,2,1777,Vajnory,,EXACT
+mom:87,BIRTH,6,6,1776,Vajnory,,EXACT
+mom:86,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:87,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:88,BIRTH,23,4,1776,Vajnory,,EXACT
+mom:89,BIRTH,10,1,1779,Vajnory,,EXACT
+mom:88,DEATH,,,,r. 1817 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:89,DEATH,,,,r. 1817 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:90,BIRTH,22,5,1796,Vajnory,,EXACT
+mom:91,BIRTH,29,3,1795,Vajnory,,EXACT
+mom:90,DEATH,,,,31. 10. 1872/ 70 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:91,DEATH,,,,10. 9. 1882/ 83 r. Vajnory,Could not parse date,UNKNOWN
+mom:92,BIRTH,22,1,1801,Vajnory,,EXACT
+mom:93,BIRTH,6,6,1798,Vajnory,,EXACT
+mom:92,DEATH,,,,3. 3. 1874/ 74 r. Vajnory,Could not parse date,UNKNOWN
+mom:93,DEATH,,,,r. 1842 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:94,BIRTH,26,8,1798,Vajnory,,EXACT
+mom:95,BIRTH,21,9,1797,Vajnory,,EXACT
+mom:94,DEATH,,,,r. 1830 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:95,DEATH,,,,r. 1830 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:98,BIRTH,15,9,1780,Vajnory,,EXACT
+mom:99,BIRTH,15,3,1780,Vajnory,,EXACT
+mom:98,DEATH,,,,r. 1812 – 1850 chýba matrika,Could not parse date,UNKNOWN
+mom:99,DEATH,,,,r. 1812 – 1850 chýba matrika,Could not parse date,UNKNOWN
+mom:100,BIRTH,24,12,1781,Chorvátsky Grob,,EXACT
+mom:101,BIRTH,1,3,1786,Chorvátsky Grob,,EXACT
+mom:100,DEATH,,,,14. 12. 1832/ 51 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:101,DEATH,,,,18. 8. 1831/ 40 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:102,BIRTH,24,8,1783,Slovenský Grob,,EXACT
+mom:103,BIRTH,,,,august 1794 Slovenský Grob,Could not parse date,UNKNOWN
+mom:102,DEATH,,,,15. 9. 1843/ 67 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:103,DEATH,,,,8. 8. 1839/ 56 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:106,BIRTH,,,,cca 1776,Could not parse date,UNKNOWN
+mom:107,BIRTH,,,,cca 1778,Could not parse date,UNKNOWN
+mom:106,DEATH,,,,r. 1820 – 1860 neg.,Could not parse date,UNKNOWN
+mom:107,DEATH,,,,r. 1820 – 1860 neg.,Could not parse date,UNKNOWN
+mom:108,BIRTH,,,,cca 1782,Could not parse date,UNKNOWN
+mom:109,BIRTH,16,8,1787,Dolná Streda,,EXACT
+mom:108,DEATH,,,,14. 3. 1842/ 60 r. Dolná Streda vd.,Could not parse date,UNKNOWN
+mom:109,DEATH,,,,6. 5. 1854/ 66 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:110,BIRTH,,,,cca 1785,Could not parse date,UNKNOWN
+mom:111,BIRTH,1,8,1790,Brestovany,,EXACT
+mom:110,DEATH,,,,13. 4. 1840/ 55 r. Sereď vd.,Could not parse date,UNKNOWN
+mom:111,DEATH,,,,23. 9. 1850/ 60 r. Sereď,Could not parse date,UNKNOWN
+mom:112,BIRTH,,,,cca 1763,Could not parse date,UNKNOWN
+mom:113,BIRTH,22,5,1772,Gabčíkovo,,EXACT
+mom:112,DEATH,,,,26. 5. 1828/ 65 r. Gabčíkovo vd.,Could not parse date,UNKNOWN
+mom:113,DEATH,,,,1. 2. 1841/ 69 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:114,BIRTH,,,,cca 1782,Could not parse date,UNKNOWN
+mom:115,BIRTH,25,5,1786,Gabčíkovo,,EXACT
+mom:114,DEATH,,,,31. 1. 1849/ 67 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:115,DEATH,,,,4. 10. 1830/ 42 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:118,BIRTH,17,11,1783,Gabčíkovo,,EXACT
+mom:119,BIRTH,12,2,1785,Gabčíkovo,,EXACT
+mom:118,DEATH,,,,6. 2. 1845/ 64 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:119,DEATH,,,,3. 1. 1841/ 55 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:120,BIRTH,26,8,1801,Szany,,EXACT
+mom:121,BIRTH,18,12,1812,Szany,,EXACT
+mom:120,DEATH,,,,20. 7. 1851/ 49 r. Szany vd.,Could not parse date,UNKNOWN
+mom:121,DEATH,,,,30. 4. 1874/ 62 r. Szany,Could not parse date,UNKNOWN
+mom:122,BIRTH,2,12,1821,Babót,,EXACT
+mom:123,BIRTH,14,10,1815,Szany,,EXACT
+mom:122,DEATH,,,,po r. 1895,Could not parse date,UNKNOWN
+mom:123,DEATH,,,,26. 10. 1880/ 63 r. Szany,Could not parse date,UNKNOWN
+mom:124,BIRTH,27,8,1813,Malá Lúč,,EXACT
+mom:124,DEATH,,,,pred r. 1877,Could not parse date,UNKNOWN
+mom:125,DEATH,,,,r. 1850 – 1895 neg.,Could not parse date,UNKNOWN
+mom:126,BIRTH,28,11,1815,Veľký Lég,,EXACT
+mom:127,BIRTH,18,11,1831,Póšfa (Holice),,EXACT
+mom:126,DEATH,,,,2. 5. 1891/ 77 r. Blatná na Ostrove,Could not parse date,UNKNOWN
+mom:127,DEATH,,,,po r. 1906,Could not parse date,UNKNOWN
+mom:128,BIRTH,30,9,1747,Vajnory,,EXACT
+mom:129,BIRTH,,,,cca. 1751,Could not parse date,UNKNOWN
+mom:128,DEATH,,,,20. 12. 1800/ 55 r. Vajnory,Could not parse date,UNKNOWN
+mom:129,DEATH,,,,22. 3. 1798/ 47 r. Vajnory,Could not parse date,UNKNOWN
+mom:130,BIRTH,,,,pred r. 1811,Could not parse date,UNKNOWN
+mom:131,BIRTH,,,,pred r. 1811,Could not parse date,UNKNOWN
+mom:130,DEATH,,,,po r. 1811 neg. Vajnory,Could not parse date,UNKNOWN
+mom:131,DEATH,,,,po r. 1811 neg. Vajnory,Could not parse date,UNKNOWN
+mom:132,BIRTH,,,,r. 1748 – 1774 neg. Vajnory,Could not parse date,UNKNOWN
+mom:133,BIRTH,,,,r. 1748 – 1774 neg. Vajnory,Could not parse date,UNKNOWN
+mom:132,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:133,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:134,BIRTH,28,5,1776,Vajnory,,EXACT
+mom:135,BIRTH,9,1,1777,Vajnory,,EXACT
+mom:134,DEATH,,,,po r. 1815,Could not parse date,UNKNOWN
+mom:135,DEATH,,,,po r. 1815,Could not parse date,UNKNOWN
+mom:136,BIRTH,2,2,1744,Vajnory,,EXACT
+mom:137,BIRTH,26,5,1752,Vajnory,,EXACT
+mom:136,DEATH,,,,1. 8. 1796/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:137,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:138,BIRTH,10,3,1762,Vajnory,,EXACT
+mom:139,BIRTH,13,7,1762,Vajnory,,EXACT
+mom:138,DEATH,,,,7. 12. 1795/ 34 r. Vajnory,Could not parse date,UNKNOWN
+mom:139,DEATH,,,,r. 1811 – 185 (nie je matrika),Could not parse date,UNKNOWN
+mom:140,BIRTH,17,8,1788,Vajnory,,EXACT
+mom:141,BIRTH,4,7,1782,Vajnory,,EXACT
+mom:140,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:141,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:142,BIRTH,16,1,1775,Vajnory,,EXACT
+mom:143,BIRTH,2,10,1777,Vajnory,,EXACT
+mom:142,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:143,DEATH,,,,do r. 1850,Could not parse date,UNKNOWN
+mom:144,BIRTH,3,12,1749,Vajnory,,EXACT
+mom:145,BIRTH,30,4,1751,Vajnory,,EXACT
+mom:144,DEATH,,,,26. 4. 1808/ 63 r. Vajnory,Could not parse date,UNKNOWN
+mom:145,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:146,BIRTH,4,7,1769,Vajnory,,EXACT
+mom:147,BIRTH,,,,r. 1760 – 1775 neg.,Could not parse date,UNKNOWN
+mom:146,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:147,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:148,BIRTH,21,7,1786,Vajnory,,EXACT
+mom:149,BIRTH,17,11,1788,Vajnory,,EXACT
+mom:148,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:149,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:150,BIRTH,27,10,1771,Vajnory,,EXACT
+mom:151,BIRTH,31,1,1788,Vajnory,,EXACT
+mom:150,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:151,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:152,BIRTH,11,3,1777,Vajnory,,EXACT
+mom:153,BIRTH,24,9,1778,Vajnory,,EXACT
+mom:152,DEATH,,,,r. 1817 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:153,DEATH,,,,r. 1817 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:154,BIRTH,15,8,1783,Vajnory,,EXACT
+mom:155,BIRTH,30,12,1789,Vajnory,,EXACT
+mom:154,DEATH,,,,r. 1826 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:155,DEATH,,,,r. 1826 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:158,BIRTH,29,1,1757,Vajnory,,EXACT
+mom:159,BIRTH,20,1,1767,Vajnory,,EXACT
+mom:158,DEATH,,,,10. 8. 1809/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:159,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:160,BIRTH,2,4,1731,Vajnory,,EXACT
+mom:161,BIRTH,14,10,1731,Vajnory,,EXACT
+mom:160,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:161,DEATH,,,,29. 6. 1801/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:162,BIRTH,,,,cca 1715,Could not parse date,UNKNOWN
+mom:163,BIRTH,,,,cca 1723,Could not parse date,UNKNOWN
+mom:162,DEATH,,,,15. 8. 1785/ 70 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:163,DEATH,,,,7. 6. 1803/ 80 r. Vajnory,Could not parse date,UNKNOWN
+mom:164,BIRTH,,,,cca. 1728,Could not parse date,UNKNOWN
+mom:165,BIRTH,18,1,1726,Vajnory,,EXACT
+mom:164,DEATH,,,,20. 12. 1775/ 47 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:165,DEATH,,,,1. 9. 1793/ 67 r. Vajnory,Could not parse date,UNKNOWN
+mom:166,BIRTH,31,3,1729,Vajnory,,EXACT
+mom:167,BIRTH,,,,cca. 1729,Could not parse date,UNKNOWN
+mom:166,DEATH,,,,11. 6. 1773/ 50 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:167,DEATH,,,,11. 4. 1804/ 75 r. Vajnory,Could not parse date,UNKNOWN
+mom:168,BIRTH,27,11,1729,Svätý Jur,,EXACT
+mom:169,BIRTH,22,3,1735,Vajnory,,EXACT
+mom:168,DEATH,,,,23. 9. 1803/ 77 r. Vajnory,Could not parse date,UNKNOWN
+mom:169,DEATH,,,,13. 10. 1800/ 65 r. Vajnory,Could not parse date,UNKNOWN
+mom:170,BIRTH,16,1,1754,Vajnory,,EXACT
+mom:171,BIRTH,8,9,1755,Vajnory,,EXACT
+mom:170,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:171,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:172,BIRTH,4,7,1750,Vajnory,,EXACT
+mom:173,BIRTH,8,1,1754,Vajnory,,EXACT
+mom:172,DEATH,,,,20. 3. 1794/ 45 r. Vajnory,Could not parse date,UNKNOWN
+mom:173,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:174,BIRTH,12,10,1750,Vajnory,,EXACT
+mom:175,BIRTH,1,7,1755,Vajnory,,EXACT
+mom:174,DEATH,,,,16. 7. 1807/ 58 r. Vajnory,Could not parse date,UNKNOWN
+mom:175,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:176,BIRTH,,,,cca 1740,Could not parse date,UNKNOWN
+mom:177,BIRTH,,,,cca 1739,Could not parse date,UNKNOWN
+mom:176,DEATH,,,,24. 1. 1789/ 49 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:177,DEATH,,,,16. 12. 1809/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:178,BIRTH,13,3,1737,Vajnory,,EXACT
+mom:179,BIRTH,24,11,1743,Vajnory,,EXACT
+mom:178,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:179,DEATH,,,,5. 2. 1787/ 40 r. Vajnory,Could not parse date,UNKNOWN
+mom:180,BIRTH,28,12,1768,Vajnory,,EXACT
+mom:181,BIRTH,24,3,1772,Vajnory,,EXACT
+mom:180,DEATH,,,,29. 4. 1797/ 28 r. Vajnory,Could not parse date,UNKNOWN
+mom:181,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:182,BIRTH,27,3,1765,Vajnory,,EXACT
+mom:183,BIRTH,11,8,1770,Vajnory,,EXACT
+mom:182,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:183,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:184,BIRTH,18,1,1773,Vajnory,,EXACT
+mom:185,BIRTH,13,12,1775,Vajnory,,EXACT
+mom:184,DEATH,,,,r. 1827 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:185,DEATH,,,,r. 1827 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:186,BIRTH,4,8,1754,Vajnory,,EXACT
+mom:186,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:187,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:188,BIRTH,15,8,1772,Vajnory,,EXACT
+mom:189,BIRTH,10,8,1766,Vajnory,,EXACT
+mom:188,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:189,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:190,BIRTH,25,9,1762,Vajnory,,EXACT
+mom:191,BIRTH,7,10,1767,Vajnory,,EXACT
+mom:190,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:191,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:196,BIRTH,3,12,1749,Vajnory,,EXACT
+mom:197,BIRTH,30,4,1751,Vajnory,,EXACT
+mom:196,DEATH,,,,26. 4. 1808/ 63 r. Vajnory,Could not parse date,UNKNOWN
+mom:197,DEATH,,,,r. 1812 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:198,BIRTH,,,,cca 1736,Could not parse date,UNKNOWN
+mom:199,BIRTH,4,2,1740,Vajnory,,EXACT
+mom:198,DEATH,,,,2. 10. 1797/ 61 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:199,DEATH,,,,23. 12. 1809/ 77 r. Vajnory,Could not parse date,UNKNOWN
+mom:200,BIRTH,16,1,1754,Chorvátsky Grob,,EXACT
+mom:201,BIRTH,,,,cca 1752,Could not parse date,UNKNOWN
+mom:200,DEATH,,,,20. 2. 1807/ 53 r. Chorvátsky Grob vd.,Could not parse date,UNKNOWN
+mom:201,DEATH,,,,29. 9. 1837/ 85 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:202,BIRTH,8,1,1750,Chorvátsky Grob,,EXACT
+mom:203,BIRTH,,,,r. 1740 – 1760 neg.,Could not parse date,UNKNOWN
+mom:202,DEATH,,,,23. 12. 1799/ 51 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:203,DEATH,,,,r. 1787 – 1845 neg.,Could not parse date,UNKNOWN
+mom:204,BIRTH,,,,r. 1740 – 1755 neg.,Could not parse date,UNKNOWN
+mom:205,BIRTH,13,1,1754,Slovenský Grob,,EXACT
+mom:204,DEATH,,,,jún 1792/ 47 r. Slovenský Grob vd.,Could not parse date,UNKNOWN
+mom:205,DEATH,,,,30. 11. 1806/ 68 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:206,BIRTH,6,1,1759,Slovenský Grob,,EXACT
+mom:207,BIRTH,15,7,1767,Slovenský Grob,,EXACT
+mom:206,DEATH,,,,3. 3. 1814/ 60 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:207,DEATH,,,,r. 1804 – 1843 neg.,Could not parse date,UNKNOWN
+mom:218,BIRTH,6,3,1760,Dolná Streda,,EXACT
+mom:219,BIRTH,19,9,1765,Dolná Streda,,EXACT
+mom:218,DEATH,,,,4. 1. 1805/ 40 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:219,DEATH,,,,r. 1805 – 1845 neg.,Could not parse date,UNKNOWN
+mom:222,BIRTH,1,3,1755,Brestovany,,EXACT
+mom:223,BIRTH,12,4,1760,Dolná Streda,,EXACT
+mom:222,DEATH,,,,8. 11. 1815/ 60 r. Brestovany vd.,Could not parse date,UNKNOWN
+mom:223,DEATH,,,,3. 4. 1822/ 67 r. Brestovany,Could not parse date,UNKNOWN
+mom:226,BIRTH,,,,cca 1718,Could not parse date,UNKNOWN
+mom:227,BIRTH,9,3,1731,Gabčíkovo,,EXACT
+mom:226,DEATH,,,,11. 1. 1802/ 84 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:227,DEATH,,,,2. 1. 1800/ 67 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:230,BIRTH,,,,cca 1759,Could not parse date,UNKNOWN
+mom:231,BIRTH,3,7,1760,Gabčíkovo,,EXACT
+mom:230,DEATH,,,,5. 8. 1800/ 41 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:231,DEATH,,,,r. 1793 – 1840 neg.,Could not parse date,UNKNOWN
+mom:236,BIRTH,,,,cca 1755,Could not parse date,UNKNOWN
+mom:237,BIRTH,2,3,1761,Gabčíkovo,,EXACT
+mom:236,DEATH,,,,21. 1. 1810/ 55 r. Gabčíkovo vd.,Could not parse date,UNKNOWN
+mom:237,DEATH,,,,26. 1. 1829/ 80 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:238,BIRTH,1,6,1749,Gabčíkovo,,EXACT
+mom:239,BIRTH,8,11,1760,Gabčíkovo,,EXACT
+mom:238,DEATH,,,,13. 4. 1818/ 69 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:239,DEATH,10,11,1811,Gabčíkovo,,EXACT
+mom:240,BIRTH,19,1,1763,Szany,,EXACT
+mom:241,BIRTH,29,10,1771,Szany,,EXACT
+mom:240,DEATH,,,,23. 8. 1834/ 74 r. Szany,Could not parse date,UNKNOWN
+mom:241,DEATH,,,,8. 8. 1808/ 38 r. Szany,Could not parse date,UNKNOWN
+mom:242,BIRTH,15,7,1784,Szany,,EXACT
+mom:243,BIRTH,28,11,1780,Szany,,EXACT
+mom:242,DEATH,,,,2. 10. 1840/ 67 r. Szany vd.,Could not parse date,UNKNOWN
+mom:243,DEATH,,,,14. 5. 1858/ 80 r. Szany,Could not parse date,UNKNOWN
+mom:244,BIRTH,,,,cca 1764,Could not parse date,UNKNOWN
+mom:245,BIRTH,,,,cca 1771,Could not parse date,UNKNOWN
+mom:244,DEATH,,,,26. 8. 1834/ 54 r. Babót vd.,Could not parse date,UNKNOWN
+mom:245,DEATH,9,8,1836,Babót,,EXACT
+mom:246,BIRTH,25,7,1784,Szany,,EXACT
+mom:247,BIRTH,2,1,1791,Szany,,EXACT
+mom:246,DEATH,,,,7. 2. 1847/ 65 r. Szany,Could not parse date,UNKNOWN
+mom:247,DEATH,,,,9. 5. 1829/ 38 r. Szany,Could not parse date,UNKNOWN
+mom:250,BIRTH,10,11,1786,Malá Lúč,,EXACT
+mom:251,BIRTH,24,8,1785,Holice,,EXACT
+mom:250,DEATH,,,,5. 3. 1847/ 60 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:251,DEATH,,,,r. 1815 – 1860 neg.,Could not parse date,UNKNOWN
+mom:252,BIRTH,30,10,1785,Malý Lég,,EXACT
+mom:253,BIRTH,30,4,1778,Masníkovo,,EXACT
+mom:252,DEATH,,,,17. 7. 1856/ 81 r. Masníkovo,Could not parse date,UNKNOWN
+mom:253,DEATH,,,,r. 1826 – 1860 neg.,Could not parse date,UNKNOWN
+mom:254,BIRTH,11,1,1805,Póšfa (Holice),,EXACT
+mom:255,BIRTH,19,12,1805,Čechová,,EXACT
+mom:254,DEATH,,,,6. 10. 1866/ 60 r. Blatná na Ostrove,Could not parse date,UNKNOWN
+mom:255,DEATH,,,,r. 1847 – 1885 neg.,Could not parse date,UNKNOWN
+mom:256,BIRTH,,,,cca. 1706,Could not parse date,UNKNOWN
+mom:257,BIRTH,,,,cca. 1719,Could not parse date,UNKNOWN
+mom:256,DEATH,,,,7. 2. 1776/ 70 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:257,DEATH,,,,1. 7. 1782/ 63 r. Vajnory,Could not parse date,UNKNOWN
+mom:260,BIRTH,,,,cca 1732,Could not parse date,UNKNOWN
+mom:261,BIRTH,,,,cca 1734,Could not parse date,UNKNOWN
+mom:260,DEATH,,,,9. 12. 1792/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:261,DEATH,,,,25. 10. 1764/ 30 r. Vajnory,Could not parse date,UNKNOWN
+mom:262,BIRTH,15,12,1740,Vajnory,,EXACT
+mom:263,BIRTH,18,5,1744,Vajnory,,EXACT
+mom:262,DEATH,,,,5. 3. 1803/ 62 r. Vajnory,Could not parse date,UNKNOWN
+mom:263,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:268,BIRTH,2,4,1731,Vajnory,,EXACT
+mom:269,BIRTH,14,10,1731,Vajnory,,EXACT
+mom:268,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:269,DEATH,,,,29. 6. 1801/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:270,BIRTH,3,3,1749,Vajnory,,EXACT
+mom:271,BIRTH,2,12,1753,Vajnory,,EXACT
+mom:270,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:271,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:272,BIRTH,,,,cca. 1715,Could not parse date,UNKNOWN
+mom:273,BIRTH,,,,cca. 1722,Could not parse date,UNKNOWN
+mom:272,DEATH,,,,29. 11. 1786/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:273,DEATH,,,,14. 9. 1749/ 27 r. Vajnory,Could not parse date,UNKNOWN
+mom:274,BIRTH,,,,cca. 1719,Could not parse date,UNKNOWN
+mom:275,BIRTH,,,,cca. 1724,Could not parse date,UNKNOWN
+mom:274,DEATH,,,,1. 2. 1764/ 45 r. Vajnory,Could not parse date,UNKNOWN
+mom:275,DEATH,,,,r. 1746 – 1793 neg. Vajnory,Could not parse date,UNKNOWN
+mom:276,BIRTH,11,10,1732,Vajnory,,EXACT
+mom:277,BIRTH,22,5,1741,Vajnory,,EXACT
+mom:276,DEATH,,,,14. 4. 1796/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:277,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:278,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:279,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:278,DEATH,,,,1. 8. 1788/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:279,DEATH,,,,12. 11. 1791/ 65 r. Vajnory,Could not parse date,UNKNOWN
+mom:280,BIRTH,25,9,1762,Vajnory,,EXACT
+mom:281,BIRTH,7,10,1767,Vajnory,,EXACT
+mom:280,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:281,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:282,BIRTH,6,11,1741,Vajnory,,EXACT
+mom:283,BIRTH,26,5,1752,Vajnory,,EXACT
+mom:282,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:283,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:284,BIRTH,11,10,1732,Vajnory,,EXACT
+mom:285,BIRTH,22,5,1741,Vajnory,,EXACT
+mom:284,DEATH,,,,14. 4. 1796/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:285,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:286,BIRTH,,,,cca 1738,Could not parse date,UNKNOWN
+mom:287,BIRTH,13,11,1743,Vajnory,,EXACT
+mom:286,DEATH,,,,7. 4. 1798/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:287,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:288,BIRTH,29,1,1728,Vajnory /Bratislava,,EXACT
+mom:289,BIRTH,,,,r. 1720 – 1733 neg.,Could not parse date,UNKNOWN
+mom:288,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:289,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:292,BIRTH,22,9,1729,Vajnory,,EXACT
+mom:293,BIRTH,29,9,1731,Vajnory,,EXACT
+mom:292,DEATH,,,,26. 5. 1803/ 75 r. Vajnory,Could not parse date,UNKNOWN
+mom:293,DEATH,,,,18. 2. 1801/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:296,BIRTH,30,1,1761,Vajnory,,EXACT
+mom:297,BIRTH,16,7,1761,Vajnory,,EXACT
+mom:296,DEATH,,,,13. 3. 1786/ 27 r. Vajnory,Could not parse date,UNKNOWN
+mom:297,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:298,BIRTH,26,6,1764,Vajnory,,EXACT
+mom:299,BIRTH,30,6,1767,Vajnory,,EXACT
+mom:298,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:299,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:300,BIRTH,24,12,1731,Vajnory,,EXACT
+mom:301,BIRTH,,,,r. 1740 – 1755 neg.,Could not parse date,UNKNOWN
+mom:300,DEATH,,,,21. 5. 1784/ 54 r. Vajnory,Could not parse date,UNKNOWN
+mom:301,DEATH,,,,r. 1813 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:302,BIRTH,2,2,1744,Vajnory,,EXACT
+mom:303,BIRTH,26,5,1752,Vajnory,,EXACT
+mom:302,DEATH,,,,1. 8. 1796/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:303,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:304,BIRTH,27,11,1729,Svätý Jur,,EXACT
+mom:305,BIRTH,22,3,1735,Vajnory,,EXACT
+mom:304,DEATH,,,,23. 9. 1803/ 77 r. Vajnory,Could not parse date,UNKNOWN
+mom:305,DEATH,,,,13. 10. 1800/ 65 r. Vajnory,Could not parse date,UNKNOWN
+mom:306,BIRTH,16,1,1754,Vajnory,,EXACT
+mom:307,BIRTH,8,9,1755,Vajnory,,EXACT
+mom:306,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:307,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:308,BIRTH,2,2,1753,Vajnory,,EXACT
+mom:309,BIRTH,1,4,1758,Vajnory,,EXACT
+mom:308,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:309,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:310,BIRTH,29,10,1762,Vajnory,,EXACT
+mom:311,BIRTH,28,11,1762,Vajnory,,EXACT
+mom:310,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:311,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:312,BIRTH,,,,cca 1728,Could not parse date,UNKNOWN
+mom:313,BIRTH,,,,cca 1726,Could not parse date,UNKNOWN
+mom:312,DEATH,,,,1. 8. 1788/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:313,DEATH,,,,12. 11. 1791/ 65 r. Vajnory,Could not parse date,UNKNOWN
+mom:314,BIRTH,14,10,1742,Vajnory,,EXACT
+mom:315,BIRTH,20,3,1747,Vajnory,,EXACT
+mom:314,DEATH,,,,10. 4. 1808/ 68 r. Vajnory,Could not parse date,UNKNOWN
+mom:315,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:316,BIRTH,22,9,1729,Vajnory,,EXACT
+mom:317,BIRTH,29,9,1731,Vajnory,,EXACT
+mom:316,DEATH,,,,26. 5. 1803/ 75 r. Vajnory,Could not parse date,UNKNOWN
+mom:317,DEATH,,,,18. 2. 1801/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:318,BIRTH,6,8,1739,Vajnory,,EXACT
+mom:319,BIRTH,,,,(13. 2. 1741 Vajnory),Could not parse date,UNKNOWN
+mom:318,DEATH,,,,19. 11. 1789/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:319,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:320,BIRTH,,,,cca. 1796,Could not parse date,UNKNOWN
+mom:321,BIRTH,,,,cca. 1796,Could not parse date,UNKNOWN
+mom:320,DEATH,,,,r. 1731 – 1848 neg. Vajnory vd.,Could not parse date,UNKNOWN
+mom:321,DEATH,,,,17. 8. 1749/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:322,BIRTH,,,,cca. 1703,Could not parse date,UNKNOWN
+mom:323,BIRTH,,,,cca. 1703,Could not parse date,UNKNOWN
+mom:322,DEATH,,,,r. 1737 – 1772 neg. Vajnory vd.,Could not parse date,UNKNOWN
+mom:323,DEATH,,,,24. 6. 1772/ 69 r. Vajnory,Could not parse date,UNKNOWN
+mom:328,BIRTH,,,,cca. 1692,Could not parse date,UNKNOWN
+mom:329,BIRTH,,,,cca. 1700,Could not parse date,UNKNOWN
+mom:328,DEATH,,,,9. 5. 1732/ 40 r. Vajnory,Could not parse date,UNKNOWN
+mom:329,DEATH,,,,po r. 1733,Could not parse date,UNKNOWN
+mom:330,BIRTH,,,,cca. 1700,Could not parse date,UNKNOWN
+mom:331,BIRTH,,,,cca. 1700,Could not parse date,UNKNOWN
+mom:330,DEATH,,,,po r. 1726,Could not parse date,UNKNOWN
+mom:331,DEATH,,,,po r. 1726,Could not parse date,UNKNOWN
+mom:332,BIRTH,,,,cca. 1700,Could not parse date,UNKNOWN
+mom:333,BIRTH,,,,cca. 1700,Could not parse date,UNKNOWN
+mom:332,DEATH,,,,pred r. 1744,Could not parse date,UNKNOWN
+mom:333,DEATH,,,,po r. 1744,Could not parse date,UNKNOWN
+mom:334,BIRTH,,,,cca 1683,Could not parse date,UNKNOWN
+mom:335,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:334,DEATH,,,,24. 4. 1763/ 80 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:335,DEATH,,,,1. 8. 1768/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:336,DEATH,,,,r. 1729 – 1780 neg.,Could not parse date,UNKNOWN
+mom:337,DEATH,,,,r. 1729 – 1780 neg.,Could not parse date,UNKNOWN
+mom:344,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:345,BIRTH,,,,cca 1720,Could not parse date,UNKNOWN
+mom:344,DEATH,,,,15. 2. 1790/ 58 r. Vajnory,Could not parse date,UNKNOWN
+mom:345,DEATH,,,,22. 7. 1787/ 67 r. Vajnory,Could not parse date,UNKNOWN
+mom:346,BIRTH,,,,cca 1726,Could not parse date,UNKNOWN
+mom:347,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:346,DEATH,,,,22. 2. 1766/ 40 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:347,DEATH,,,,12. 3. 1771/ 38 r. Vajnory,Could not parse date,UNKNOWN
+mom:348,BIRTH,,,,cca 1710,Could not parse date,UNKNOWN
+mom:349,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:348,DEATH,,,,26. 12. 1778/ 68 r. Vajnory,Could not parse date,UNKNOWN
+mom:349,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:350,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:351,BIRTH,2,11,1725,Svätý Jur,,EXACT
+mom:350,DEATH,,,,6. 1. 1777/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:351,DEATH,,,,23. 12. 1758/ 25 r. Vajnory,Could not parse date,UNKNOWN
+mom:356,BIRTH,,,,cca 1688,Could not parse date,UNKNOWN
+mom:357,BIRTH,,,,cca 1704,Could not parse date,UNKNOWN
+mom:356,DEATH,,,,18. 9. 1748/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:357,DEATH,,,,10. 10. 1764/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:358,BIRTH,,,,cca 1713,Could not parse date,UNKNOWN
+mom:359,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:358,DEATH,,,,28. 9. 1773/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:359,DEATH,,,,r. 1766 – 1773 neg.,Could not parse date,UNKNOWN
+mom:360,BIRTH,21,12,1730,Vajnory,,EXACT
+mom:361,BIRTH,17,6,1737,Vajnory,,EXACT
+mom:360,DEATH,,,,28. 9. 1792/ 70 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:361,DEATH,,,,7. 2. 1808/ 80 r. Vajnory,Could not parse date,UNKNOWN
+mom:362,BIRTH,29,5,1733,Vajnory,,EXACT
+mom:363,BIRTH,22,5,1741,Vajnory,,EXACT
+mom:362,DEATH,,,,20. 2. 1790/ 49 r. Vajnory,Could not parse date,UNKNOWN
+mom:363,DEATH,,,,24. 6. 1790/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:366,BIRTH,2,11,1736,Vajnory,,EXACT
+mom:367,BIRTH,22,1,1744,Vajnory,,EXACT
+mom:366,DEATH,,,,9. 1. 1772/ 38 r. Vajnory,Could not parse date,UNKNOWN
+mom:367,DEATH,,,,8. 2. 1774/ 34 r. Chorv. Grob,Could not parse date,UNKNOWN
+mom:370,BIRTH,,,,cca 1740 – 1755,Could not parse date,UNKNOWN
+mom:371,BIRTH,,,,cca 1740 – 1755,Could not parse date,UNKNOWN
+mom:370,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:371,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:372,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:373,BIRTH,6,12,1731,Vajnory,,EXACT
+mom:372,DEATH,,,,26. 2. 1794/ 63 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:373,DEATH,,,,14. 4. 1807/ 73 r. Vajnory,Could not parse date,UNKNOWN
+mom:376,BIRTH,23,5,1735,Vajnory,,EXACT
+mom:377,BIRTH,,,,r. 1725 – 1740 neg.,Could not parse date,UNKNOWN
+mom:376,DEATH,,,,8. 7. 1798/ 63 r. Vajnory,Could not parse date,UNKNOWN
+mom:377,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:378,BIRTH,,,,r. 1730 – 1745 neg.,Could not parse date,UNKNOWN
+mom:379,BIRTH,15,1,1738,Vajnory,,EXACT
+mom:378,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:379,DEATH,,,,3. 9. 1774/ 36 r. Vajnory,Could not parse date,UNKNOWN
+mom:380,BIRTH,3,12,1734,Vajnory,,EXACT
+mom:381,BIRTH,,,,r. 1730 – 1743,Could not parse date,UNKNOWN
+mom:380,DEATH,,,,8. 12. 1789/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:381,DEATH,,,,16. 2. 1806/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:382,BIRTH,10,10,1737,Vajnory,,EXACT
+mom:382,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:383,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:398,BIRTH,,,,cca 1704,Could not parse date,UNKNOWN
+mom:399,BIRTH,,,,cca 1706,Could not parse date,UNKNOWN
+mom:398,DEATH,,,,6. 1. 1772/ 68 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:399,DEATH,,,,16. 9. 1774/ 68 r.,Could not parse date,UNKNOWN
+mom:400,BIRTH,15,10,1717,Chorvátsky Grob,,EXACT
+mom:401,BIRTH,,,,r. 1720 – 1735 neg.,Could not parse date,UNKNOWN
+mom:400,DEATH,,,,14. 2. 1800/ 82 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:401,DEATH,,,,28. 4. 1796/ 70 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:404,BIRTH,,,,r. 1705 – 1722 neg.,Could not parse date,UNKNOWN
+mom:405,BIRTH,21,2,1715,Cajla,,EXACT
+mom:404,DEATH,,,1756,– 1783 vd.,,YEAR_ONLY
+mom:405,DEATH,,,,24. 5. 1783/ 60 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:410,BIRTH,1,9,1724,Slovenský Grob,,EXACT
+mom:411,BIRTH,8,8,1731,Slovenský Grob,,EXACT
+mom:410,DEATH,,,,jún 1792/ 67 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:411,DEATH,,,,4. 6. 1772/ 48 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:412,BIRTH,,,,cca 1718,Could not parse date,UNKNOWN
+mom:413,BIRTH,11,2,1723,Slovenský Grob,,EXACT
+mom:412,DEATH,,,,júl 1794/ 76 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:413,DEATH,,,1764,– 1794,,YEAR_ONLY
+mom:414,BIRTH,23,1,1725,Slovenský Grob,,EXACT
+mom:415,BIRTH,4,5,1724,Slovenský Grob,,EXACT
+mom:414,DEATH,,,,28. 9. 1767/ 45 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:415,DEATH,,,,r. 1767 – 1800 neg.,Could not parse date,UNKNOWN
+mom:436,BIRTH,19,8,1728,Dolná Streda,,EXACT
+mom:437,BIRTH,,,,cca 1720 – 1735,Could not parse date,UNKNOWN
+mom:436,DEATH,,,,20. 6. 1764/ 33 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:437,DEATH,,,,r. 1764 – 1800 neg.,Could not parse date,UNKNOWN
+mom:438,BIRTH,,,,cca 1726,Could not parse date,UNKNOWN
+mom:439,BIRTH,,,,cca 1731,Could not parse date,UNKNOWN
+mom:438,DEATH,,,,3. 4. 1786/ 60 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:439,DEATH,,,,2. 11. 1781/ 50 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:444,BIRTH,30,11,1725,Brestovany,,EXACT
+mom:445,BIRTH,,,,cca 1720 – 1730,Could not parse date,UNKNOWN
+mom:444,DEATH,,,,9. 3. 1764/ 41 r. Brestovany,Could not parse date,UNKNOWN
+mom:445,DEATH,,,,r. 1764 – 1805 neg.,Could not parse date,UNKNOWN
+mom:446,BIRTH,14,9,1731,Dolná Streda,,EXACT
+mom:447,BIRTH,26,9,1741,Dolná Streda,,EXACT
+mom:446,DEATH,,,,9. 5. 1801/ 67 r. Dolná Streda vd.,Could not parse date,UNKNOWN
+mom:447,DEATH,,,,24. 10. 1810/ 66 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:454,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:455,BIRTH,,,,cca 1695 – 1705,Could not parse date,UNKNOWN
+mom:454,DEATH,,,,5. 10. 1763/ 65 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:455,DEATH,,,,r. 1740 – 1780 neg.,Could not parse date,UNKNOWN
+mom:462,BIRTH,,,,cca 1728,Could not parse date,UNKNOWN
+mom:463,BIRTH,22,11,1730,Gabčíkovo,,EXACT
+mom:462,DEATH,,,,10. 7. 1789/ 61 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:463,DEATH,,,,18. 3. 1811/ 86 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:474,BIRTH,,,,pred r. 1720,Could not parse date,UNKNOWN
+mom:475,BIRTH,12,7,1727,Gabčíkovo,,EXACT
+mom:474,DEATH,,,,24. 6. 1766/ 43 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:475,DEATH,,,,20. 3. 1787/ 59 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:476,BIRTH,,,,pred r. 1720,Could not parse date,UNKNOWN
+mom:477,BIRTH,11,8,1720,Gabčíkovo,,EXACT
+mom:476,DEATH,,,,4. 4. 1774/ 50 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:477,DEATH,,,,23. 5. 1772/ 47 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:478,BIRTH,12,10,1745,Gabčíkovo,,EXACT
+mom:479,BIRTH,,,,cca 1730 – 1745,Could not parse date,UNKNOWN
+mom:478,DEATH,,,,15. 4. 1785/ 56 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:479,DEATH,,,,r. 1768 – 1800 neg.,Could not parse date,UNKNOWN
+mom:482,BIRTH,8,4,1727,Szany,,EXACT
+mom:483,BIRTH,19,6,1750,Szany,,EXACT
+mom:482,DEATH,,,,r. 1790 – 1820 neg.,Could not parse date,UNKNOWN
+mom:483,DEATH,,,,r. 1790 – 1820 neg.,Could not parse date,UNKNOWN
+mom:484,BIRTH,24,7,1754,Szany,,EXACT
+mom:485,BIRTH,22,7,1757,Páli,,EXACT
+mom:484,DEATH,,,,r. 1793 – 1815 neg.,Could not parse date,UNKNOWN
+mom:485,DEATH,,,,r. 1793 – 1815 neg.,Could not parse date,UNKNOWN
+mom:486,BIRTH,10,1,1752,Szany,,EXACT
+mom:486,DEATH,,,,r. 1798 – 1850 neg.,Could not parse date,UNKNOWN
+mom:487,DEATH,,,,r. 1798 – 1850 neg.,Could not parse date,UNKNOWN
+mom:494,BIRTH,16,4,1749,Szany,,EXACT
+mom:495,BIRTH,,,,cca 1759,Could not parse date,UNKNOWN
+mom:494,DEATH,,,,r. 1799 – 1820 neg.,Could not parse date,UNKNOWN
+mom:495,DEATH,,,,r. 1799 – 1820 neg.,Could not parse date,UNKNOWN
+mom:500,BIRTH,2,2,1751,Malá Lúč,,EXACT
+mom:501,BIRTH,14,2,1754,Malá Lúč,,EXACT
+mom:500,DEATH,,,,2. 3. 1803/ 52 r. Malá Lúč vd.,Could not parse date,UNKNOWN
+mom:501,DEATH,,,,2. 2. 1807/ 55 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:502,BIRTH,19,8,1760,Holice,,EXACT
+mom:503,BIRTH,,,,r. 1750 – 1765 neg.,Could not parse date,UNKNOWN
+mom:502,DEATH,,,,r. 1785 – 1850 neg.,Could not parse date,UNKNOWN
+mom:503,DEATH,,,,r. 1785 – 1850 neg.,Could not parse date,UNKNOWN
+mom:504,BIRTH,,,,13. 10 . 1752 Malý Lég,Could not parse date,UNKNOWN
+mom:505,BIRTH,,,,cca 1755,Could not parse date,UNKNOWN
+mom:504,DEATH,,,,r. 1785 – 1830 neg.,Could not parse date,UNKNOWN
+mom:505,DEATH,,,,15. 11. 1785/ 30 r. Malý Lég,Could not parse date,UNKNOWN
+mom:506,BIRTH,,,,r. 1740 – 1765 neg.,Could not parse date,UNKNOWN
+mom:507,BIRTH,,,,r. 1740 – 1765 neg.,Could not parse date,UNKNOWN
+mom:506,DEATH,,,,r. 1791 – 1840 neg.,Could not parse date,UNKNOWN
+mom:507,DEATH,,,,r. 1791 – 1840 neg.,Could not parse date,UNKNOWN
+mom:508,BIRTH,,,,r. 1750 – 1775 neg.,Could not parse date,UNKNOWN
+mom:509,BIRTH,2,7,1766,Malá Lúč,,EXACT
+mom:508,DEATH,,,,r. 1811 – 1870 neg.,Could not parse date,UNKNOWN
+mom:509,DEATH,,,,r. 1811 – 1870 neg.,Could not parse date,UNKNOWN
+mom:510,BIRTH,16,5,1763,Čechová,,EXACT
+mom:511,BIRTH,13,9,1772,Čechová,,EXACT
+mom:510,DEATH,,,,9. 2. 1843/ 84 r. Čechová,Could not parse date,UNKNOWN
+mom:511,DEATH,,,,15. 4. 1826/ 57 r. Čechová,Could not parse date,UNKNOWN
+mom:524,BIRTH,,,,cca 1718,Could not parse date,UNKNOWN
+mom:525,BIRTH,,,,cca 1716,Could not parse date,UNKNOWN
+mom:524,DEATH,,,,3. 9. 1768/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:525,DEATH,,,,2. 12. 1766/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:526,BIRTH,,,,cca 1688,Could not parse date,UNKNOWN
+mom:526,DEATH,,,,18. 9. 1748/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:527,DEATH,,,,r. 1744 – 1800 neg.,Could not parse date,UNKNOWN
+mom:536,BIRTH,,,,cca. 1796,Could not parse date,UNKNOWN
+mom:537,BIRTH,,,,cca. 1796,Could not parse date,UNKNOWN
+mom:536,DEATH,,,,r. 1731 – 1848 neg. Vajnory vd.,Could not parse date,UNKNOWN
+mom:537,DEATH,,,,17. 8. 1749/ 52 r. Vajnory,Could not parse date,UNKNOWN
+mom:538,BIRTH,,,,cca. 1703,Could not parse date,UNKNOWN
+mom:539,BIRTH,,,,cca. 1703,Could not parse date,UNKNOWN
+mom:538,DEATH,,,,r. 1737 – 1772 neg. Vajnory vd.,Could not parse date,UNKNOWN
+mom:539,DEATH,,,,24. 6. 1772/ 69 r. Vajnory,Could not parse date,UNKNOWN
+mom:540,BIRTH,,,,cca. 1712,Could not parse date,UNKNOWN
+mom:541,BIRTH,,,,cca. 1712,Could not parse date,UNKNOWN
+mom:540,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:541,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:542,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:543,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:542,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:543,DEATH,,,,po r. 1811,Could not parse date,UNKNOWN
+mom:552,BIRTH,,,,cca 1711,Could not parse date,UNKNOWN
+mom:553,BIRTH,,,,cca 1714,Could not parse date,UNKNOWN
+mom:552,DEATH,,,,5. 4. 1777/ 66 r. Vajnory,Could not parse date,UNKNOWN
+mom:553,DEATH,,,,1. 5. 1764/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:554,BIRTH,,,,cca 1716,Could not parse date,UNKNOWN
+mom:555,BIRTH,,,,cca 1723,Could not parse date,UNKNOWN
+mom:554,DEATH,,,,28. 6. 1782/ 66 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:555,DEATH,,,,19. 4. 1799/ 76 r. Vajnory,Could not parse date,UNKNOWN
+mom:560,BIRTH,3,12,1734,Vajnory,,EXACT
+mom:561,BIRTH,,,,cca 1740 – 1745,Could not parse date,UNKNOWN
+mom:560,DEATH,,,,13. 12. 1789/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:561,DEATH,,,,16. 2. 1806/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:562,BIRTH,10,10,1737,Vajnory,,EXACT
+mom:562,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:563,DEATH,,,,po r. 1810 (nie je matrika),Could not parse date,UNKNOWN
+mom:564,BIRTH,,,,cca 1693,Could not parse date,UNKNOWN
+mom:565,BIRTH,,,,cca 1708,Could not parse date,UNKNOWN
+mom:564,DEATH,,,,10. 3. 1771/ 78 r. Vajnory,Could not parse date,UNKNOWN
+mom:565,DEATH,,,,24. 2. 1758/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:566,BIRTH,,,,cca 1719,Could not parse date,UNKNOWN
+mom:567,BIRTH,,,,cca 1728,Could not parse date,UNKNOWN
+mom:566,DEATH,,,,1. 2. 1764/ 45 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:567,DEATH,,,,28. 2. 1801/ 73 r. Vajnory,Could not parse date,UNKNOWN
+mom:574,BIRTH,,,,cca 1709,Could not parse date,UNKNOWN
+mom:575,BIRTH,,,,cca 1709,Could not parse date,UNKNOWN
+mom:574,DEATH,,,,8. 12. 1754/ 45 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:575,DEATH,,,,14. 3. 1784/ 75 r. Vajnory,Could not parse date,UNKNOWN
+mom:584,BIRTH,,,,cca 1700,Could not parse date,UNKNOWN
+mom:585,BIRTH,,,,cca 1710,Could not parse date,UNKNOWN
+mom:584,DEATH,,,,27. 6. 1773/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:585,DEATH,,,,12. 2. 1764/ 47 r. Vajnory,Could not parse date,UNKNOWN
+mom:586,BIRTH,,,,cca 1683,Could not parse date,UNKNOWN
+mom:587,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:586,DEATH,,,,24. 4. 1763/ 80 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:587,DEATH,,,,1. 8. 1768/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:592,BIRTH,20,2,1734,Vajnory,,EXACT
+mom:593,BIRTH,,,,cca 1743,Could not parse date,UNKNOWN
+mom:592,DEATH,,,,23. 7. 1773/ 45 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:593,DEATH,,,,6. 3. 1775/ 32 r. Vajnory,Could not parse date,UNKNOWN
+mom:596,BIRTH,19,6,1730,Vajnory,,EXACT
+mom:597,BIRTH,,,,cca 1719,Could not parse date,UNKNOWN
+mom:596,DEATH,,,,7. 3. 1805/ 74 r. Vajnory,Could not parse date,UNKNOWN
+mom:597,DEATH,,,,10. 3. 1795/ 76 r. Vajnory,Could not parse date,UNKNOWN
+mom:598,BIRTH,,,,r. 1720 – 1740 neg.,Could not parse date,UNKNOWN
+mom:599,BIRTH,,,,cca 1731,Could not parse date,UNKNOWN
+mom:598,DEATH,,,,po r. 1810,Could not parse date,UNKNOWN
+mom:599,DEATH,,,,1. 3. 1801/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:600,BIRTH,,,,cca 1693,Could not parse date,UNKNOWN
+mom:601,BIRTH,,,,cca 1708,Could not parse date,UNKNOWN
+mom:600,DEATH,,,,10. 3. 1771/ 78 r. Vajnory,Could not parse date,UNKNOWN
+mom:601,DEATH,,,,24. 2. 1758/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:604,BIRTH,,,,cca 1715,Could not parse date,UNKNOWN
+mom:605,BIRTH,,,,cca 1722,Could not parse date,UNKNOWN
+mom:604,DEATH,,,,29. 11. 1786/ 71 r. Vajnory,Could not parse date,UNKNOWN
+mom:605,DEATH,,,,14. 9. 1749/ 27 r. Vajnory,Could not parse date,UNKNOWN
+mom:608,BIRTH,,,,r. 1690 – 1710 neg.,Could not parse date,UNKNOWN
+mom:608,DEATH,,,,r. 1729 – 1800 neg.,Could not parse date,UNKNOWN
+mom:609,DEATH,,,,r. 1729 – 1800 neg.,Could not parse date,UNKNOWN
+mom:610,BIRTH,,,,cca 1703,Could not parse date,UNKNOWN
+mom:611,BIRTH,,,,cca 1710,Could not parse date,UNKNOWN
+mom:610,DEATH,,,,27. 6. 1773/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:611,DEATH,,,,12. 2. 1764/ 47 r. Vajnory,Could not parse date,UNKNOWN
+mom:612,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:613,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:612,DEATH,,,,20. 12. 1775/ 47 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:613,DEATH,,,,1. 9. 1793/ 67 r. Vajnory,Could not parse date,UNKNOWN
+mom:614,BIRTH,,,,cca 1723,Could not parse date,UNKNOWN
+mom:615,BIRTH,,,,cca 1716,Could not parse date,UNKNOWN
+mom:614,DEATH,,,,11. 6. 1773/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:615,DEATH,,,,15. 10. 1796/ 80 r. Vajnory,Could not parse date,UNKNOWN
+mom:616,BIRTH,,,,cca 1725,Could not parse date,UNKNOWN
+mom:617,BIRTH,,,,cca 1722,Could not parse date,UNKNOWN
+mom:616,DEATH,,,,11. 6. 1797/ 72 r. Vajnory,Could not parse date,UNKNOWN
+mom:617,DEATH,,,,7. 3. 1786/ 64 r. Vajnory,Could not parse date,UNKNOWN
+mom:618,BIRTH,,,,cca 1729,Could not parse date,UNKNOWN
+mom:619,BIRTH,,,,cca 1737,Could not parse date,UNKNOWN
+mom:618,DEATH,,,,17. 1. 1794/ 65 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:619,DEATH,,,,18. 9. 1797/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:620,BIRTH,,,,r. 1730 – 1745 neg.,Could not parse date,UNKNOWN
+mom:621,BIRTH,15,1,1738,Vajnory,,EXACT
+mom:620,DEATH,,,,po r. 1810,Could not parse date,UNKNOWN
+mom:621,DEATH,,,,3. 9. 1774/ 36 r. Vajnory,Could not parse date,UNKNOWN
+mom:622,BIRTH,,,,cca 1719,Could not parse date,UNKNOWN
+mom:623,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:622,DEATH,,,,22. 10. 1799/ 80 r. Vajnory,Could not parse date,UNKNOWN
+mom:623,DEATH,,,,r. 1811 – 1850 (nie je matrika),Could not parse date,UNKNOWN
+mom:628,DEATH,,,,r. 1745 – 1810 neg.,Could not parse date,UNKNOWN
+mom:629,DEATH,,,,r. 1745 – 1810 neg.,Could not parse date,UNKNOWN
+mom:630,BIRTH,,,,cca 1719,Could not parse date,UNKNOWN
+mom:631,BIRTH,,,,cca 1704,Could not parse date,UNKNOWN
+mom:630,DEATH,,,,3. 1. 1754/ 35 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:631,DEATH,,,,28. 9. 1764/ 60 r. Vajnory,Could not parse date,UNKNOWN
+mom:632,BIRTH,,,,cca 1700,Could not parse date,UNKNOWN
+mom:633,BIRTH,,,,cca 1710,Could not parse date,UNKNOWN
+mom:632,DEATH,,,,27. 6. 1773/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:633,DEATH,,,,12. 2. 1764/ 47 r. Vajnory,Could not parse date,UNKNOWN
+mom:634,BIRTH,,,,cca 1683,Could not parse date,UNKNOWN
+mom:635,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:634,DEATH,,,,24. 4. 1763/ 80 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:635,DEATH,,,,1. 8. 1768/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:636,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:637,BIRTH,,,,cca 1719,Could not parse date,UNKNOWN
+mom:636,DEATH,,,,30. 12. 1758/ 60 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:637,DEATH,,,,16. 2. 1769/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:702,BIRTH,,,,r. 1680 – 1705 neg.,Could not parse date,UNKNOWN
+mom:702,DEATH,,,,r. 1731 – 1770 neg.,Could not parse date,UNKNOWN
+mom:703,DEATH,,,,r. 1731 – 1770 neg.,Could not parse date,UNKNOWN
+mom:720,BIRTH,,,,cca 1710,Could not parse date,UNKNOWN
+mom:720,DEATH,,,,r. 1737 – 1755 (chýbajú matriky) vd.,Could not parse date,UNKNOWN
+mom:721,DEATH,,,,16. 11. 1755/ 45 r. Vajnory,Could not parse date,UNKNOWN
+mom:724,BIRTH,,,,cca 1710 – 1712,Could not parse date,UNKNOWN
+mom:725,BIRTH,,,,cca 1700 – 1712,Could not parse date,UNKNOWN
+mom:724,DEATH,,,,30. 4. 1783/ 65 r. Vajnory,Could not parse date,UNKNOWN
+mom:725,DEATH,,,,r. 1751 – 1800 neg.,Could not parse date,UNKNOWN
+mom:726,BIRTH,,,,cca 1716,Could not parse date,UNKNOWN
+mom:727,BIRTH,,,,pred r. 1725,Could not parse date,UNKNOWN
+mom:726,DEATH,,,,28. 6. 1782/ 66 r. Vajnory,Could not parse date,UNKNOWN
+mom:727,DEATH,,,,12. 3. 1774/ 40 r. Vajnory,Could not parse date,UNKNOWN
+mom:732,BIRTH,,,,cca 1708,Could not parse date,UNKNOWN
+mom:732,DEATH,,,,3. 12. 1758/ 50 r. Vajnory,Could not parse date,UNKNOWN
+mom:733,DEATH,,,,r. 1736 – 1800 neg.,Could not parse date,UNKNOWN
+mom:752,BIRTH,,,,cca 1684,Could not parse date,UNKNOWN
+mom:752,DEATH,,,,5. 10. 1759/ 75 r. Vajnory,Could not parse date,UNKNOWN
+mom:753,DEATH,,,,r. 1735 – 1795 neg.,Could not parse date,UNKNOWN
+mom:758,BIRTH,,,,cca 1683,Could not parse date,UNKNOWN
+mom:759,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:758,DEATH,,,,24. 4. 1763/ 80 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:759,DEATH,,,,1. 8. 1768/ 70 r. Vajnory,Could not parse date,UNKNOWN
+mom:760,BIRTH,,,,cca 1717,Could not parse date,UNKNOWN
+mom:761,BIRTH,,,,cca 1714,Could not parse date,UNKNOWN
+mom:760,DEATH,,,,17. 9. 1753/ 36 r. Vajnory vd.,Could not parse date,UNKNOWN
+mom:761,DEATH,,,,16. 12. 1754/ 40 r. Vajnory,Could not parse date,UNKNOWN
+mom:800,BIRTH,,,,cca 1667,Could not parse date,UNKNOWN
+mom:801,BIRTH,,,,cca 1679,Could not parse date,UNKNOWN
+mom:800,DEATH,,,,17. 5. 1762/ 95 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:801,DEATH,,,,17. 5. 1739/ 60 r. Chorvátsky Grob,Could not parse date,UNKNOWN
+mom:810,BIRTH,,,,cca 1660 – 1680,Could not parse date,UNKNOWN
+mom:811,BIRTH,,,,cca 1670 – 1680,Could not parse date,UNKNOWN
+mom:810,DEATH,,,,r. 1723 – 1760 neg.,Could not parse date,UNKNOWN
+mom:811,DEATH,,,,r. 1723 – 1760 neg.,Could not parse date,UNKNOWN
+mom:820,BIRTH,17,12,1691,Slovenský Grob,,EXACT
+mom:821,BIRTH,21,1,1694,Pezinok,,EXACT
+mom:820,DEATH,,,,3. 11. 1736/ 38 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:821,DEATH,,,,r. 1733 – 1770 neg.,Could not parse date,UNKNOWN
+mom:822,BIRTH,4,11,1693,Slovenský Grob,,EXACT
+mom:823,BIRTH,,,,cca 1695,Could not parse date,UNKNOWN
+mom:822,DEATH,,,,22. 4. 1740/ 45 r. Slovenský Grob vd.,Could not parse date,UNKNOWN
+mom:823,DEATH,,,,8. 3. 1748/ 53 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:826,BIRTH,,,,cca 1690 - 1700,Could not parse date,UNKNOWN
+mom:827,BIRTH,,,,cca 1703,Could not parse date,UNKNOWN
+mom:826,DEATH,22,9,1750,Slovenský Grob,,EXACT
+mom:827,DEATH,,,,29. 3. 1743/ 40 r. Slovenský Grob,Could not parse date,UNKNOWN
+mom:830,BIRTH,3,4,1682,Slovenský Grob,,EXACT
+mom:831,BIRTH,6,5,1691,Viničné,,EXACT
+mom:830,DEATH,,,,r. 1728 – 1750 neg.,Could not parse date,UNKNOWN
+mom:831,DEATH,,,,r. 1728 – 1750 neg.,Could not parse date,UNKNOWN
+mom:872,BIRTH,,,,cca 1689,Could not parse date,UNKNOWN
+mom:872,DEATH,,,,22. 5. 1741/ 52 r. Dolná Streda,Could not parse date,UNKNOWN
+mom:873,DEATH,,,,r. 1728 – 1760 neg.,Could not parse date,UNKNOWN
+mom:892,DEATH,,,,r. 1731 – 1800 neg.,Could not parse date,UNKNOWN
+mom:893,DEATH,,,,r. 1731 – 1800 neg.,Could not parse date,UNKNOWN
+mom:894,DEATH,,,,r. 1747 – 1800 neg.,Could not parse date,UNKNOWN
+mom:895,DEATH,,,,r. 1747 – 1800 neg.,Could not parse date,UNKNOWN
+mom:926,DEATH,,,,r. 1730 – 1800 neg.,Could not parse date,UNKNOWN
+mom:927,DEATH,,,,r. 1730 – 1800 neg.,Could not parse date,UNKNOWN
+mom:950,BIRTH,,,,cca 1690 – 1705,Could not parse date,UNKNOWN
+mom:951,BIRTH,,,,cca 1690 – 1705,Could not parse date,UNKNOWN
+mom:950,DEATH,,,,r. 1737 – 1788 neg.,Could not parse date,UNKNOWN
+mom:951,DEATH,,,,r. 1737 – 1788 neg.,Could not parse date,UNKNOWN
+mom:954,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:954,DEATH,,,,5. 10. 1763/ 65 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:955,DEATH,,,,r. 1740 – 1800 neg.,Could not parse date,UNKNOWN
+mom:956,BIRTH,,,,cca 1705,Could not parse date,UNKNOWN
+mom:957,BIRTH,,,,cca 1712,Could not parse date,UNKNOWN
+mom:956,DEATH,,,,17. 1. 1761/ 56 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:957,DEATH,,,,9. 12. 1747/ 35 r. Gabčíkovo,Could not parse date,UNKNOWN
+mom:964,BIRTH,,,,cca 1693,Could not parse date,UNKNOWN
+mom:965,BIRTH,,,,pred r. 1713,Could not parse date,UNKNOWN
+mom:964,DEATH,,,,15. 10. 1757/ 64 r. Szany,Could not parse date,UNKNOWN
+mom:965,DEATH,,,1749,– 1800 neg.,,YEAR_ONLY
+mom:1000,BIRTH,19,8,1711,Malá Lúč,,EXACT
+mom:1001,BIRTH,16,3,1716,Malá Lúč,,EXACT
+mom:1000,DEATH,,,,12. 5. 1785/ 74 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:1001,DEATH,,,,30. 11. 1775/ 60 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:1002,BIRTH,1,12,1706,Malá Lúč,,EXACT
+mom:1003,BIRTH,17,3,1712,Horná Potôň,,EXACT
+mom:1002,DEATH,,,,r. 1754 – 1780 neg.,Could not parse date,UNKNOWN
+mom:1003,DEATH,,,,r. 1754 – 1780 neg.,Could not parse date,UNKNOWN
+mom:1004,BIRTH,10,1,1725,Holice,,EXACT
+mom:1005,BIRTH,13,4,1733,Čechová,,EXACT
+mom:1004,DEATH,,,,5. 1. 1790/ 68 r. Malý Budín,Could not parse date,UNKNOWN
+mom:1005,DEATH,,,,r. 1760 – 1800 neg.,Could not parse date,UNKNOWN
+mom:1008,BIRTH,,,,cca 1708,Could not parse date,UNKNOWN
+mom:1009,BIRTH,4,2,1725,Malý Lég,,EXACT
+mom:1008,DEATH,,,,8. 10. 1790/ 82 r. Malý Lég,Could not parse date,UNKNOWN
+mom:1009,DEATH,,,,16. 5. 1759/ 38 r. Malý Lég,Could not parse date,UNKNOWN
+mom:1018,BIRTH,23,11,1734,Malá Lúč,,EXACT
+mom:1019,BIRTH,27,10,1738,Malá Lúč,,EXACT
+mom:1018,DEATH,,,,25. 5. 1787/ 52 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:1019,DEATH,,,1785,– 1787 neg.,,YEAR_ONLY
+mom:1020,BIRTH,26,8,1718,Čechová,,EXACT
+mom:1021,BIRTH,11,1,1726,Nemešseg,,EXACT
+mom:1020,DEATH,,,,4. 11. 1797/ 80 r. Čechová,Could not parse date,UNKNOWN
+mom:1021,DEATH,,,,8. 7. 1795/ 71 r. Čechová,Could not parse date,UNKNOWN
+mom:1022,BIRTH,17,4,1731,Čechová,,EXACT
+mom:1023,BIRTH,,,,cca 1748,Could not parse date,UNKNOWN
+mom:1022,DEATH,,,,6. 10. 1801/ 70 r. Čechová,Could not parse date,UNKNOWN
+mom:1023,DEATH,,,,13. 7. 1790/ 42 r. Čechová,Could not parse date,UNKNOWN
+mom:2000,BIRTH,,,,cca 1778,Could not parse date,UNKNOWN
+mom:2000,DEATH,,,,r. 1730 – 1748 neg. vd.,Could not parse date,UNKNOWN
+mom:2001,DEATH,,,,20. 8. 1748/ 70 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:2004,BIRTH,,,,pred r. 1689,Could not parse date,UNKNOWN
+mom:2005,BIRTH,,,,pred r. 1689,Could not parse date,UNKNOWN
+mom:2004,DEATH,,,,r. 1713 – 1750 neg.,Could not parse date,UNKNOWN
+mom:2005,DEATH,,,,r. 1713 – 1750 neg.,Could not parse date,UNKNOWN
+mom:2006,BIRTH,,,,pred r. 1689,Could not parse date,UNKNOWN
+mom:2007,BIRTH,,,,pred r. 1689,Could not parse date,UNKNOWN
+mom:2006,DEATH,,,,r. 1721 – 1750 neg.,Could not parse date,UNKNOWN
+mom:2007,DEATH,,,,r. 1721 – 1750 neg.,Could not parse date,UNKNOWN
+mom:2008,BIRTH,24,2,1697,Holice,,EXACT
+mom:2009,BIRTH,,,,cca 1698,Could not parse date,UNKNOWN
+mom:2008,DEATH,,,,28. 12. 1753/ 56 r. Holice vd.,Could not parse date,UNKNOWN
+mom:2009,DEATH,,,,6. 4. 1758/ 60 r. Holice,Could not parse date,UNKNOWN
+mom:2010,BIRTH,,,,cca 1701,Could not parse date,UNKNOWN
+mom:2011,BIRTH,18,9,1705,Kostolná Gala,,EXACT
+mom:2010,DEATH,,,,10. 12. 1771/ 70 r. Čechová,Could not parse date,UNKNOWN
+mom:2011,DEATH,,,,r. 1744 – 1800 neg.,Could not parse date,UNKNOWN
+mom:2016,BIRTH,16,9,1685,Šamorín,,EXACT
+mom:2017,BIRTH,,,,cca 1690 – 1695,Could not parse date,UNKNOWN
+mom:2016,DEATH,,,,r. 1729 – 1760 neg.,Could not parse date,UNKNOWN
+mom:2017,DEATH,,,,4. 9. 1743/ 45 r. Šamorín,Could not parse date,UNKNOWN
+mom:2018,BIRTH,14,11,1700,Veľký Lég,,EXACT
+mom:2019,BIRTH,15,10,1701,Benkova Potôň,,EXACT
+mom:2018,DEATH,,,,4. 2. 1779/ 80 r. Malý Lég,Could not parse date,UNKNOWN
+mom:2019,DEATH,,,,7. 10. 1771/ 70 r. Malý Lég,Could not parse date,UNKNOWN
+mom:2036,BIRTH,11,1,1697,Malá Lúč,,EXACT
+mom:2037,BIRTH,11,8,1709,Holice,,EXACT
+mom:2036,DEATH,,,,28. 4. 1764/ 70 r. Malá Lúč vd.,Could not parse date,UNKNOWN
+mom:2037,DEATH,,,,13. 11. 1770/ 60 r. Malá Lúč,Could not parse date,UNKNOWN
+mom:2038,BIRTH,26,8,1710,Malá Lúč,,EXACT
+mom:2039,BIRTH,24,1,1720,Veľká Lúč,,EXACT
+mom:2038,DEATH,,,,r. 1738 – 1800 neg.,Could not parse date,UNKNOWN
+mom:2039,DEATH,,,,r. 1738 – 1800 neg.,Could not parse date,UNKNOWN
+mom:2040,BIRTH,29,1,1693,Čechová,,EXACT
+mom:2041,BIRTH,,,,cca 1692,Could not parse date,UNKNOWN
+mom:2040,DEATH,,,,20. 7. 1767/ 73 Čechová,Could not parse date,UNKNOWN
+mom:2041,DEATH,,,,12. 2. 1777/ 85 r. Čechová,Could not parse date,UNKNOWN
+mom:2044,BIRTH,15,11,1695,Čechová,,EXACT
+mom:2045,BIRTH,,,,cca 1711,Could not parse date,UNKNOWN
+mom:2044,DEATH,,,,15. 4. 1763/ 63 r. Čechová,Could not parse date,UNKNOWN
+mom:2045,DEATH,,,,23. 8. 1758/ 49 r. Čechová,Could not parse date,UNKNOWN

@@ -1,0 +1,1165 @@
+person_key,side,doc_person_id,first_name,last_name,sex,notes
+dad:10,dad,10,Michael Kosztura 24,r.,,Michael Kosztura 24 r.
+dad:100,dad,100,Joannes,Kimak,,Joannes Kimak
+dad:101,dad,101,Anna,Kosztura,,Anna Kosztura
+dad:102,dad,102,Joannes Vasenko,Koszik,,Joannes Vasenko Koszik
+dad:103,dad,103,Eva,Gmitrov,,Eva Gmitrov
+dad:104,dad,104,Michail Udiča,Mizik,,Michail Udiča Mizik
+dad:105,dad,105,Maria,Tancoš,,Maria Tancoš
+dad:106,dad,106,Thomas Vasko,Simko,,Thomas Vasko Simko
+dad:107,dad,107,Maria,Simonka,,Maria Simonka
+dad:108,dad,108,Georgius,Grohol,,Georgius Grohol
+dad:109,dad,109,Maria,Absolon,,Maria Absolon
+dad:11,dad,11,Anna,Jurcs,,Anna Jurcs
+dad:110,dad,110,vd. Joan,Kraniak,,vd. Joan Kraniak
+dad:111,dad,111,Maria,Škrab,,Maria Škrab
+dad:112,dad,112,Gregorius,Raticza,,Gregorius Raticza
+dad:113,dad,113,Maria,N.,,Maria N.
+dad:116,dad,116,Michal,Katanik,,Michal Katanik
+dad:117,dad,117,Maria,Friczko,,Maria Friczko
+dad:118,dad,118,,,,
+dad:119,dad,119,,,,
+dad:12,dad,12,Joannes,Katanik,,Joannes Katanik
+dad:120,dad,120,Joan,Kostura,,Joan Kostura
+dad:121,dad,121,Maria,Szokol,,Maria Szokol
+dad:122,dad,122,Joannes Jurcsiv,Tvardzik,,Joannes Jurcsiv Tvardzik
+dad:123,dad,123,Maria,N.,,Maria N.
+dad:124,dad,124,Michail,Udiča,,Michail Udiča
+dad:125,dad,125,Anna,Bereznyak,,Anna Bereznyak
+dad:126,dad,126,Michael,Kostura,,Michael Kostura
+dad:127,dad,127,Eva,Timčišin,,Eva Timčišin
+dad:128,dad,128,Joan,Markovogo,,Joan Markovogo
+dad:129,dad,129,Anna,Adamovogo,,Anna Adamovogo
+dad:13,dad,13,Anna,Mizik,,Anna Mizik
+dad:130,dad,130,Joan,Škrab,,Joan Škrab
+dad:131,dad,131,Maria,Kupkovogo,,Maria Kupkovogo
+dad:14,dad,14,Elias,Raticza,,Elias Raticza
+dad:148,dad,148,,,,
+dad:149,dad,149,,,,
+dad:15,dad,15,Susanna,Kosztura,,Susanna Kosztura
+dad:150,dad,150,,,,
+dad:151,dad,151,,,,
+dad:16,dad,16,Michaël Marko 24,r.,,Michaël Marko 24 r.
+dad:160,dad,160,,,,
+dad:161,dad,161,,,,
+dad:162,dad,162,,,,
+dad:163,dad,163,,,,
+dad:166,dad,166,Theodor,Tirpak,,Theodor Tirpak
+dad:167,dad,167,Anna,Adamovogo,,Anna Adamovogo
+dad:17,dad,17,Anna,Koszik,,Anna Koszik
+dad:18,dad,18,János Hruts 22,r.,,János Hruts 22 r.
+dad:19,dad,19,Maria Ratica 18,r.,,Maria Ratica 18 r.
+dad:192,dad,192,Michail,Katanik,,Michail Katanik
+dad:193,dad,193,Eva,Timčišin,,Eva Timčišin
+dad:194,dad,194,Vasilij,Feco,,Vasilij Feco
+dad:195,dad,195,Maria,N.,,Maria N.
+dad:196,dad,196,,,,
+dad:197,dad,197,,,,
+dad:198,dad,198,Andrei,Šaina,,Andrei Šaina
+dad:199,dad,199,Maria,,,Maria
+dad:2,dad,2,Peter,Marko,,Peter Marko
+dad:20,dad,20,Michael Kosztura 19,r.,,Michael Kosztura 19 r.
+dad:208,dad,208,Michael Udič,Mizik,,Michael Udič Mizik
+dad:209,dad,209,Maria,Ševcovogo,,Maria Ševcovogo
+dad:21,dad,21,Anna Kimak 19,r.,,Anna Kimak 19 r.
+dad:210,dad,210,Joan,Tancoš,,Joan Tancoš
+dad:211,dad,211,Anna,Cupak,,Anna Cupak
+dad:216,dad,216,,,,
+dad:217,dad,217,,,,
+dad:218,dad,218,Jacobus,Absolon,,Jacobus Absolon
+dad:219,dad,219,Anna,Kindlarovits,,Anna Kindlarovits
+dad:22,dad,22,Georgius Jurts 24,r.,,Georgius Jurts 24 r.
+dad:220,dad,220,Andreas,Krajnyak,,Andreas Krajnyak
+dad:221,dad,221,Maria,N.,,Maria N.
+dad:222,dad,222,Theodorus,Škrab,,Theodorus Škrab
+dad:223,dad,223,Maria,N.,,Maria N.
+dad:23,dad,23,Anna Kendra Brázsina 18,r.,,Anna Kendra Brázsina 18 r.
+dad:232,dad,232,Michail,Katanik,,Michail Katanik
+dad:233,dad,233,Eva,Timčišin,,Eva Timčišin
+dad:234,dad,234,,,,
+dad:235,dad,235,,,,
+dad:24,dad,24,Josef Katanik 26,r.,,Josef Katanik 26 r.
+dad:240,dad,240,Joan,Kostura,,Joan Kostura
+dad:241,dad,241,Nastasia,Celnik,,Nastasia Celnik
+dad:248,dad,248,Michail,Udič,,Michail Udič
+dad:249,dad,249,Eva,Katanik,,Eva Katanik
+dad:25,dad,25,Eva Kimak 18,r.,,Eva Kimak 18 r.
+dad:252,dad,252,,,,
+dad:253,dad,253,,,,
+dad:254,dad,254,Vasilij,Timčišin,,Vasilij Timčišin
+dad:255,dad,255,Maria,Tirpak,,Maria Tirpak
+dad:26,dad,26,Joannes Mizik 24,r.,,Joannes Mizik 24 r.
+dad:27,dad,27,Maria Grocholy 16,r.,,Maria Grocholy 16 r.
+dad:28,dad,28,Mihály Raticza 23,r.,,Mihály Raticza 23 r.
+dad:29,dad,29,Maria Katanik 18,r.,,Maria Katanik 18 r.
+dad:3,dad,3,Eva,Kataniková,,Eva Kataniková
+dad:30,dad,30,Michael Kosztura 24,r.,,Michael Kosztura 24 r.
+dad:31,dad,31,Eva Udics 18,r.,,Eva Udics 18 r.
+dad:32,dad,32,Joannes,Marko,,Joannes Marko
+dad:33,dad,33,Maria Batsov,Ondik,,Maria Batsov Ondik
+dad:332,dad,332,,,,
+dad:333,dad,333,,,,
+dad:334,dad,334,,,,
+dad:335,dad,335,,,,
+dad:34,dad,34,,,,
+dad:35,dad,35,,,,
+dad:36,dad,36,vd. András Chruscs 29 r.,3x,,vd. András Chruscs 29 r. 3x
+dad:37,dad,37,Anastazia Csitsvara 18,r.,,Anastazia Csitsvara 18 r.
+dad:38,dad,38,Michael,Raticza,,Michael Raticza
+dad:384,dad,384,Stefan,Katanik,,Stefan Katanik
+dad:385,dad,385,Evdokia,N.,,Evdokia N.
+dad:388,dad,388,,,,
+dad:389,dad,389,,,,
+dad:39,dad,39,Eva,Evčak,,Eva Evčak
+dad:390,dad,390,,,,
+dad:391,dad,391,,,,
+dad:396,dad,396,,,,
+dad:397,dad,397,,,,
+dad:398,dad,398,,,,
+dad:399,dad,399,,,,
+dad:4,dad,4,Peter,Marko,,Peter Marko
+dad:40,dad,40,Michael,Kostura,,Michael Kostura
+dad:41,dad,41,Eva,Timčišin,,Eva Timčišin
+dad:418,dad,418,Peter,Ševcovogo,,Peter Ševcovogo
+dad:419,dad,419,Maria,Sirokovogo,,Maria Sirokovogo
+dad:42,dad,42,Michael,Kimak,,Michael Kimak
+dad:420,dad,420,Dimitrij,Tancoš,,Dimitrij Tancoš
+dad:421,dad,421,Elena,Vasiliovovgo,,Elena Vasiliovovgo
+dad:422,dad,422,Gregorij,Cupak,,Gregorij Cupak
+dad:423,dad,423,Maria,N.,,Maria N.
+dad:43,dad,43,Anna,Svetz,,Anna Svetz
+dad:44,dad,44,Andreas,Jurts,,Andreas Jurts
+dad:45,dad,45,Anna,Kostura,,Anna Kostura
+dad:46,dad,46,,,,
+dad:47,dad,47,,,,
+dad:48,dad,48,Joannes Katanik 24,r.,,Joannes Katanik 24 r.
+dad:49,dad,49,Eva Sajna Skrjab 17,r.,,Eva Sajna Skrjab 17 r.
+dad:498,dad,498,Mikula,Katanik,,Mikula Katanik
+dad:499,dad,499,Elena,Ivanovova,,Elena Ivanovova
+dad:5,dad,5,Eva,Kosturová,,Eva Kosturová
+dad:50,dad,50,Michail Kimak 22,r.,,Michail Kimak 22 r.
+dad:51,dad,51,Helena Vasenko Kosik 16,r.,,Helena Vasenko Kosik 16 r.
+dad:52,dad,52,Joannes Mizik Udits 18,r.,,Joannes Mizik Udits 18 r.
+dad:53,dad,53,vd. Anna Vasko 22,r.,,vd. Anna Vasko 22 r.
+dad:54,dad,54,Joannes Groholy 24,r.,,Joannes Groholy 24 r.
+dad:55,dad,55,Maria Krajnyak 22,r.,,Maria Krajnyak 22 r.
+dad:56,dad,56,Michael,Ratica,,Michael Ratica
+dad:57,dad,57,Maria,Mikovszky,,Maria Mikovszky
+dad:58,dad,58,Joannes Katanik 24,r.,,Joannes Katanik 24 r.
+dad:59,dad,59,Eva Sajna Skrjab 17,r.,,Eva Sajna Skrjab 17 r.
+dad:6,dad,6,Ján,Katanik,,Ján Katanik
+dad:60,dad,60,Andreas,Kostura,,Andreas Kostura
+dad:61,dad,61,Anna Jurcsiv,Tvardzik,,Anna Jurcsiv Tvardzik
+dad:62,dad,62,Andreas Udits 19,r.,,Andreas Udits 19 r.
+dad:63,dad,63,Anna Kosztura 19,r.,,Anna Kosztura 19 r.
+dad:64,dad,64,Theodor Fecko,Marko,,Theodor Fecko Marko
+dad:65,dad,65,Elena,Škrab,,Elena Škrab
+dad:7,dad,7,Mária,Raticová,,Mária Raticová
+dad:72,dad,72,Josephus,Chruscs,,Josephus Chruscs
+dad:73,dad,73,Eva,Juhasz,,Eva Juhasz
+dad:74,dad,74,vd. Theodorus,Csicsvara,,vd. Theodorus Csicsvara
+dad:75,dad,75,Anastasia,Risko,,Anastasia Risko
+dad:768,dad,768,,,,
+dad:769,dad,769,,,,
+dad:770,dad,770,,,,
+dad:771,dad,771,,,,
+dad:8,dad,8,Petrus Marko 23,r.,,Petrus Marko 23 r.
+dad:80,dad,80,Ivan (Joan),Kostura,,Ivan (Joan) Kostura
+dad:81,dad,81,Nastasia,Celnik,,Nastasia Celnik
+dad:82,dad,82,Vasilij,Timčišin,,Vasilij Timčišin
+dad:83,dad,83,Maria,Tirpak,,Maria Tirpak
+dad:836,dad,836,,,,
+dad:837,dad,837,,,,
+dad:838,dad,838,,,,
+dad:839,dad,839,,,,
+dad:840,dad,840,,,,
+dad:841,dad,841,,,,
+dad:842,dad,842,,,,
+dad:843,dad,843,,,,
+dad:844,dad,844,,,,
+dad:845,dad,845,,,,
+dad:846,dad,846,,,,
+dad:847,dad,847,,,,
+dad:9,dad,9,Anna Chruscs 22,r.,,Anna Chruscs 22 r.
+dad:90,dad,90,Joan,Kostura,,Joan Kostura
+dad:91,dad,91,Maria,Szokol,,Maria Szokol
+dad:96,dad,96,Michail,Katanik,,Michail Katanik
+dad:97,dad,97,Maria,Fecovogo,,Maria Fecovogo
+dad:98,dad,98,Josif Škrab,Šajna,,Josif Škrab Šajna
+dad:99,dad,99,Nastasia,Šajn,,Nastasia Šajn
+dad:996,dad,996,* 21. 4. 1784,Eva,,* 21. 4. 1784 Eva
+dad:997,dad,997,1804 Michail,Udič,,1804 Michail Udič
+mom:10,mom,10,vd. Mathias Hlavathy 35 r.,2x,,vd. Mathias Hlavathy 35 r. 2x
+mom:100,mom,100,Joannes,Turinics,,Joannes Turinics
+mom:1000,mom,1000,Stephanus,Méry,,Stephanus Méry
+mom:1001,mom,1001,Catharina,Bo(l)dis,,Catharina Bo(l)dis
+mom:1002,mom,1002,Andreas,Nagy,,Andreas Nagy
+mom:1003,mom,1003,Sara,Kovács,,Sara Kovács
+mom:1004,mom,1004,Andreas,Szabo,,Andreas Szabo
+mom:1005,mom,1005,Catharina,Német,,Catharina Német
+mom:1006,mom,1006,,,,
+mom:1007,mom,1007,,,,
+mom:1008,mom,1008,Emericus,Nagy,,Emericus Nagy
+mom:1009,mom,1009,Catharina,Petőcz,,Catharina Petőcz
+mom:101,mom,101,Marina,Jendek,,Marina Jendek
+mom:1010,mom,1010,,,,
+mom:1011,mom,1011,,,,
+mom:1012,mom,1012,,,,
+mom:1013,mom,1013,,,,
+mom:1014,mom,1014,,,,
+mom:1015,mom,1015,,,,
+mom:1016,mom,1016,,,,
+mom:1017,mom,1017,,,,
+mom:1018,mom,1018,Andreas,Bodis,,Andreas Bodis
+mom:1019,mom,1019,Elisabetha,Simon,,Elisabetha Simon
+mom:102,mom,102,vd. Michael Pokorny 32,r.,,vd. Michael Pokorny 32 r.
+mom:1020,mom,1020,nob. Paulus,Cséfa(lva)i,,nob. Paulus Cséfa(lva)i
+mom:1021,mom,1021,Eva Peteny,Horváth,,Eva Peteny Horváth
+mom:1022,mom,1022,nob. Ignatius,Cséfalvai,,nob. Ignatius Cséfalvai
+mom:1023,mom,1023,Christina,Szabo,,Christina Szabo
+mom:103,mom,103,Maria Polak 20,r.,,Maria Polak 20 r.
+mom:104,mom,104,,,,
+mom:1048,mom,1048,,,,
+mom:1049,mom,1049,,,,
+mom:105,mom,105,,,,
+mom:1050,mom,1050,,,,
+mom:1051,mom,1051,,,,
+mom:1052,mom,1052,,,,
+mom:1053,mom,1053,,,,
+mom:1054,mom,1054,,,,
+mom:1055,mom,1055,,,,
+mom:106,mom,106,Emericus Hermon 22,r.,,Emericus Hermon 22 r.
+mom:107,mom,107,Maria Dvora(cse)k 20,r.,,Maria Dvora(cse)k 20 r.
+mom:108,mom,108,Jacobus,Krajcs(iro)vits,,Jacobus Krajcs(iro)vits
+mom:109,mom,109,Anna,Zsitnák,,Anna Zsitnák
+mom:11,mom,11,Maria Fassung 22,r.,,Maria Fassung 22 r.
+mom:110,mom,110,Andreas,Varga,,Andreas Varga
+mom:1104,mom,1104,,,,
+mom:1105,mom,1105,,,,
+mom:1106,mom,1106,,,,
+mom:1107,mom,1107,,,,
+mom:1108,mom,1108,,,,
+mom:1109,mom,1109,,,,
+mom:111,mom,111,Anna,Susedka,,Anna Susedka
+mom:1110,mom,1110,,,,
+mom:1111,mom,1111,,,,
+mom:112,mom,112,Emericus Derži 20,r.,,Emericus Derži 20 r.
+mom:1120,mom,1120,,,,
+mom:1121,mom,1121,,,,
+mom:1122,mom,1122,,,,
+mom:1123,mom,1123,,,,
+mom:1124,mom,1124,,,,
+mom:1125,mom,1125,,,,
+mom:1126,mom,1126,,,,
+mom:1127,mom,1127,,,,
+mom:1128,mom,1128,,,,
+mom:1129,mom,1129,,,,
+mom:113,mom,113,Maria Somodi 19,r.,,Maria Somodi 19 r.
+mom:1130,mom,1130,,,,
+mom:1131,mom,1131,,,,
+mom:1132,mom,1132,,,,
+mom:1133,mom,1133,,,,
+mom:1134,mom,1134,,,,
+mom:1135,mom,1135,,,,
+mom:114,mom,114,nob. Alexander,Csiba,,nob. Alexander Csiba
+mom:1148,mom,1148,,,,
+mom:1149,mom,1149,,,,
+mom:115,mom,115,Rosalia,Köpczényi,,Rosalia Köpczényi
+mom:1150,mom,1150,,,,
+mom:1151,mom,1151,,,,
+mom:116,mom,116,,,,
+mom:1168,mom,1168,,,,
+mom:1169,mom,1169,,,,
+mom:117,mom,117,,,,
+mom:1170,mom,1170,,,,
+mom:1171,mom,1171,,,,
+mom:1172,mom,1172,,,,
+mom:1173,mom,1173,,,,
+mom:1174,mom,1174,,,,
+mom:1175,mom,1175,,,,
+mom:118,mom,118,Michael Išmán 21,r.,,Michael Išmán 21 r.
+mom:1184,mom,1184,,,,
+mom:1185,mom,1185,,,,
+mom:1186,mom,1186,,,,
+mom:1187,mom,1187,,,,
+mom:119,mom,119,Maria Patassi 17,r.,,Maria Patassi 17 r.
+mom:1192,mom,1192,,,,
+mom:1193,mom,1193,,,,
+mom:1194,mom,1194,,,,
+mom:1195,mom,1195,,,,
+mom:1196,mom,1196,,,,
+mom:1197,mom,1197,,,,
+mom:1198,mom,1198,,,,
+mom:1199,mom,1199,,,,
+mom:12,mom,12,Stephanus,Gažo,,Stephanus Gažo
+mom:120,mom,120,Josephus,Áts,,Josephus Áts
+mom:1200,mom,1200,,,,
+mom:1201,mom,1201,,,,
+mom:1208,mom,1208,,,,
+mom:1209,mom,1209,,,,
+mom:121,mom,121,Julianna,Huszár,,Julianna Huszár
+mom:1210,mom,1210,,,,
+mom:1211,mom,1211,,,,
+mom:1216,mom,1216,,,,
+mom:1217,mom,1217,,,,
+mom:1218,mom,1218,,,,
+mom:1219,mom,1219,,,,
+mom:122,mom,122,Franciscus,Varga,,Franciscus Varga
+mom:1220,mom,1220,,,,
+mom:1221,mom,1221,,,,
+mom:1222,mom,1222,,,,
+mom:1223,mom,1223,,,,
+mom:1224,mom,1224,,,,
+mom:1225,mom,1225,,,,
+mom:1226,mom,1226,,,,
+mom:1227,mom,1227,,,,
+mom:1228,mom,1228,,,,
+mom:1229,mom,1229,,,,
+mom:123,mom,123,Anna,Hegedüs,,Anna Hegedüs
+mom:1230,mom,1230,,,,
+mom:1231,mom,1231,,,,
+mom:1232,mom,1232,,,,
+mom:1233,mom,1233,,,,
+mom:1234,mom,1234,,,,
+mom:1235,mom,1235,,,,
+mom:1236,mom,1236,,,,
+mom:1237,mom,1237,,,,
+mom:1238,mom,1238,,,,
+mom:1239,mom,1239,,,,
+mom:124,mom,124,Stephanus,Gyulai,,Stephanus Gyulai
+mom:1240,mom,1240,,,,
+mom:1241,mom,1241,,,,
+mom:1242,mom,1242,,,,
+mom:1243,mom,1243,,,,
+mom:1244,mom,1244,,,,
+mom:1245,mom,1245,,,,
+mom:1246,mom,1246,,,,
+mom:1247,mom,1247,,,,
+mom:125,mom,125,Rosalia,Méri,,Rosalia Méri
+mom:1256,mom,1256,,,,
+mom:1257,mom,1257,,,,
+mom:1258,mom,1258,,,,
+mom:1259,mom,1259,,,,
+mom:126,mom,126,nob. Andreas Nagy 38,r.,,nob. Andreas Nagy 38 r.
+mom:1260,mom,1260,,,,
+mom:1261,mom,1261,,,,
+mom:1262,mom,1262,,,,
+mom:1263,mom,1263,,,,
+mom:1264,mom,1264,,,,
+mom:1265,mom,1265,,,,
+mom:1266,mom,1266,,,,
+mom:1267,mom,1267,,,,
+mom:1268,mom,1268,,,,
+mom:1269,mom,1269,,,,
+mom:127,mom,127,Elisabetha Tóth 22,r.,,Elisabetha Tóth 22 r.
+mom:1270,mom,1270,,,,
+mom:1271,mom,1271,,,,
+mom:1272,mom,1272,,,,
+mom:1273,mom,1273,,,,
+mom:1274,mom,1274,,,,
+mom:1275,mom,1275,,,,
+mom:128,mom,128,Joannes Fekete,1x,,Joannes Fekete 1x
+mom:129,mom,129,vd. Catharina,Antalics,,vd. Catharina Antalics
+mom:13,mom,13,Anna,Vorlicsek,,Anna Vorlicsek
+mom:130,mom,130,Michael,Valcsek,,Michael Valcsek
+mom:131,mom,131,Anna bez,priezviska,,Anna bez priezviska
+mom:132,mom,132,Joannes,Krisstofics,,Joannes Krisstofics
+mom:133,mom,133,Anna,Polakovics,,Anna Polakovics
+mom:134,mom,134,Michael,Hlavati,,Michael Hlavati
+mom:135,mom,135,Maria,Polak,,Maria Polak
+mom:136,mom,136,Mathias,Nadazdy,,Mathias Nadazdy
+mom:137,mom,137,Anna,Ribar,,Anna Ribar
+mom:138,mom,138,Josephus,Pruder,,Josephus Pruder
+mom:139,mom,139,Anna,Grebeczy,,Anna Grebeczy
+mom:14,mom,14,Simon,Derzsi,,Simon Derzsi
+mom:140,mom,140,Stephanus Zeman 22,r.,,Stephanus Zeman 22 r.
+mom:1404,mom,1404,,,,
+mom:1405,mom,1405,,,,
+mom:1406,mom,1406,,,,
+mom:1407,mom,1407,,,,
+mom:141,mom,141,vd. Anna Fekete 25,r.,,vd. Anna Fekete 25 r.
+mom:142,mom,142,Paulus,Prudr,,Paulus Prudr
+mom:143,mom,143,Elisabetha,Bednar,,Elisabetha Bednar
+mom:144,mom,144,Thomas Zeman 24,r.,,Thomas Zeman 24 r.
+mom:1440,mom,1440,,,,
+mom:1441,mom,1441,,,,
+mom:1442,mom,1442,,,,
+mom:1443,mom,1443,,,,
+mom:1448,mom,1448,,,,
+mom:1449,mom,1449,,,,
+mom:145,mom,145,Anna Fekete 19,r.,,Anna Fekete 19 r.
+mom:1450,mom,1450,,,,
+mom:1451,mom,1451,,,,
+mom:1452,mom,1452,,,,
+mom:1453,mom,1453,,,,
+mom:1454,mom,1454,,,,
+mom:1455,mom,1455,,,,
+mom:146,mom,146,Jacobus,Szrna,,Jacobus Szrna
+mom:1464,mom,1464,,,,
+mom:1465,mom,1465,,,,
+mom:1466,mom,1466,,,,
+mom:1467,mom,1467,,,,
+mom:147,mom,147,Marina,Schkvorec,,Marina Schkvorec
+mom:148,mom,148,Jacobus Fekete 20,r.,,Jacobus Fekete 20 r.
+mom:149,mom,149,Catharina Javorka 19,r.,,Catharina Javorka 19 r.
+mom:15,mom,15,Ilona Gyulai,(Ács),,Ilona Gyulai (Ács)
+mom:150,mom,150,vd. Martinus,Fekete,,vd. Martinus Fekete
+mom:1504,mom,1504,,,,
+mom:1505,mom,1505,,,,
+mom:1506,mom,1506,,,,
+mom:1507,mom,1507,,,,
+mom:151,mom,151,Marina,Nadasdi,,Marina Nadasdi
+mom:1516,mom,1516,,,,
+mom:1517,mom,1517,,,,
+mom:1518,mom,1518,,,,
+mom:1519,mom,1519,,,,
+mom:152,mom,152,Josephus,Matula,,Josephus Matula
+mom:1520,mom,1520,,,,
+mom:1521,mom,1521,,,,
+mom:1522,mom,1522,,,,
+mom:1523,mom,1523,,,,
+mom:153,mom,153,Orsula,Ziska,,Orsula Ziska
+mom:154,mom,154,Stephanus Nadasdi 22,r.,,Stephanus Nadasdi 22 r.
+mom:155,mom,155,Maria Fassung 18,r.,,Maria Fassung 18 r.
+mom:156,mom,156,,,,
+mom:157,mom,157,,,,
+mom:158,mom,158,vd. Mathias Srna,2x,,vd. Mathias Srna 2x
+mom:159,mom,159,Maria,Meszarics,,Maria Meszarics
+mom:16,mom,16,Josephus,Fekete,,Josephus Fekete
+mom:160,mom,160,Georgius,Hlavaty,,Georgius Hlavaty
+mom:1600,mom,1600,,,,
+mom:1601,mom,1601,,,,
+mom:1602,mom,1602,,,,
+mom:1603,mom,1603,,,,
+mom:161,mom,161,Ursula,Ribar,,Ursula Ribar
+mom:162,mom,162,Michael,Krisstoficz,,Michael Krisstoficz
+mom:1620,mom,1620,,,,
+mom:1621,mom,1621,,,,
+mom:1622,mom,1622,,,,
+mom:1623,mom,1623,,,,
+mom:163,mom,163,Catharina,Polak,,Catharina Polak
+mom:164,mom,164,Thomas,Zisska,,Thomas Zisska
+mom:1640,mom,1640,,,,
+mom:1641,mom,1641,,,,
+mom:1642,mom,1642,,,,
+mom:1643,mom,1643,,,,
+mom:1644,mom,1644,,,,
+mom:1645,mom,1645,,,,
+mom:1646,mom,1646,,,,
+mom:1647,mom,1647,,,,
+mom:165,mom,165,Maria,Zeman,,Maria Zeman
+mom:1652,mom,1652,,,,
+mom:1653,mom,1653,,,,
+mom:1654,mom,1654,,,,
+mom:1655,mom,1655,,,,
+mom:166,mom,166,Georgius,Axamit,,Georgius Axamit
+mom:1660,mom,1660,,,,
+mom:1661,mom,1661,,,,
+mom:1662,mom,1662,,,,
+mom:1663,mom,1663,,,,
+mom:167,mom,167,Marina,Vitalosz,,Marina Vitalosz
+mom:168,mom,168,Andreas,Matula,,Andreas Matula
+mom:169,mom,169,Maria,Szrna,,Maria Szrna
+mom:17,mom,17,Maria,Nádasdy,,Maria Nádasdy
+mom:170,mom,170,Franciscus Ziszka 22,r.,,Franciscus Ziszka 22 r.
+mom:171,mom,171,Maria Axamit 20,r.,,Maria Axamit 20 r.
+mom:172,mom,172,Jacobus,Antalicz,,Jacobus Antalicz
+mom:173,mom,173,Anna,Faszunk,,Anna Faszunk
+mom:174,mom,174,Lucas Bajbar 25,r.,,Lucas Bajbar 25 r.
+mom:1744,mom,1744,,,,
+mom:1745,mom,1745,,,,
+mom:1746,mom,1746,,,,
+mom:1747,mom,1747,,,,
+mom:175,mom,175,Marina Krisztofficz 20,r.,,Marina Krisztofficz 20 r.
+mom:176,mom,176,Jacobus,Fassung,,Jacobus Fassung
+mom:177,mom,177,Marina,Zeman,,Marina Zeman
+mom:178,mom,178,Josephus,Benczicz,,Josephus Benczicz
+mom:1784,mom,1784,,,,
+mom:1785,mom,1785,,,,
+mom:1786,mom,1786,,,,
+mom:1787,mom,1787,,,,
+mom:1788,mom,1788,,,,
+mom:1789,mom,1789,,,,
+mom:179,mom,179,Catharina,Pruder,,Catharina Pruder
+mom:1790,mom,1790,,,,
+mom:1791,mom,1791,,,,
+mom:18,mom,18,Josephus Zemann 23,r.,,Josephus Zemann 23 r.
+mom:180,mom,180,Joannes,Vlcsek,,Joannes Vlcsek
+mom:181,mom,181,Maria,Zeman,,Maria Zeman
+mom:182,mom,182,Georgius,Benczicz,,Georgius Benczicz
+mom:183,mom,183,Maria,Fassung,,Maria Fassung
+mom:184,mom,184,Paulus,Benzsicz,,Paulus Benzsicz
+mom:185,mom,185,Maria,Fassung,,Maria Fassung
+mom:1852,mom,1852,,,,
+mom:1853,mom,1853,,,,
+mom:1854,mom,1854,,,,
+mom:1855,mom,1855,,,,
+mom:186,mom,186,Laurentius,Pruder,,Laurentius Pruder
+mom:187,mom,187,Maria,N.,,Maria N.
+mom:188,mom,188,Stephanus,Fassung,,Stephanus Fassung
+mom:189,mom,189,Maria,Fassung,,Maria Fassung
+mom:19,mom,19,Elisabetha Mattula 23,r.,,Elisabetha Mattula 23 r.
+mom:190,mom,190,Michael,Zeman,,Michael Zeman
+mom:1900,mom,1900,,,,
+mom:1901,mom,1901,,,,
+mom:1902,mom,1902,,,,
+mom:1903,mom,1903,,,,
+mom:1908,mom,1908,,,,
+mom:1909,mom,1909,,,,
+mom:191,mom,191,Elisabetha,Prudr,,Elisabetha Prudr
+mom:1910,mom,1910,,,,
+mom:1911,mom,1911,,,,
+mom:1912,mom,1912,,,,
+mom:1913,mom,1913,,,,
+mom:1914,mom,1914,,,,
+mom:1915,mom,1915,,,,
+mom:1928,mom,1928,,,,
+mom:1929,mom,1929,,,,
+mom:1930,mom,1930,,,,
+mom:1931,mom,1931,,,,
+mom:196,mom,196,Thomas,Zeman,,Thomas Zeman
+mom:197,mom,197,Anna,Fekete,,Anna Fekete
+mom:198,mom,198,Adamus,Bajbar,,Adamus Bajbar
+mom:199,mom,199,Dorothea,Bednar,,Dorothea Bednar
+mom:2,mom,2,Jozef,Fekete,,Jozef Fekete
+mom:20,mom,20,vd. Martinus Hlavathy 33 r.,2x,,vd. Martinus Hlavathy 33 r. 2x
+mom:200,mom,200,Joannes,Turinics,,Joannes Turinics
+mom:2000,mom,2000,Franciscus,Méry,,Franciscus Méry
+mom:2001,mom,2001,Helena,Guttay,,Helena Guttay
+mom:2002,mom,2002,,,,
+mom:2003,mom,2003,,,,
+mom:2004,mom,2004,Joannes,Nagy,,Joannes Nagy
+mom:2005,mom,2005,Maria,Nyerges,,Maria Nyerges
+mom:2006,mom,2006,Franciscus,Kovács,,Franciscus Kovács
+mom:2007,mom,2007,Elisabetha,Sebők,,Elisabetha Sebők
+mom:2008,mom,2008,Stephanus,Szabo,,Stephanus Szabo
+mom:2009,mom,2009,Catharina,Szabo,,Catharina Szabo
+mom:201,mom,201,Marina,Kranecz,,Marina Kranecz
+mom:2010,mom,2010,Joannes,Német,,Joannes Német
+mom:2011,mom,2011,Eva,Ferenczi,,Eva Ferenczi
+mom:2016,mom,2016,nob. Franciscus,Nagy,,nob. Franciscus Nagy
+mom:2017,mom,2017,Helena,Patonyi,,Helena Patonyi
+mom:2018,mom,2018,Laurentius,Petöcz,,Laurentius Petöcz
+mom:2019,mom,2019,Helena,Nagy,,Helena Nagy
+mom:202,mom,202,Paulus,Jendek,,Paulus Jendek
+mom:203,mom,203,Elisabetha,Veszelszky,,Elisabetha Veszelszky
+mom:2036,mom,2036,Joannes,Bo(l)dis,,Joannes Bo(l)dis
+mom:2037,mom,2037,Helena,Samul,,Helena Samul
+mom:2038,mom,2038,Michael,Simon,,Michael Simon
+mom:2039,mom,2039,Mar(garet)a,Guttaj,,Mar(garet)a Guttaj
+mom:204,mom,204,Joannes,Pokorny,,Joannes Pokorny
+mom:2040,mom,2040,nob. Paulus,Csefalvaj,,nob. Paulus Csefalvaj
+mom:2041,mom,2041,Clara,Nemet,,Clara Nemet
+mom:2042,mom,2042,,,,
+mom:2043,mom,2043,,,,
+mom:2044,mom,2044,nob. Stephanus,Csefalvai,,nob. Stephanus Csefalvai
+mom:2045,mom,2045,Elisabetha,Mészáros,,Elisabetha Mészáros
+mom:2046,mom,2046,,,,
+mom:2047,mom,2047,,,,
+mom:205,mom,205,Elisabetha,Saffranik,,Elisabetha Saffranik
+mom:206,mom,206,Paulus Polak 24,r.,,Paulus Polak 24 r.
+mom:207,mom,207,Helena (Julianna) Gastan 19,r.,,Helena (Julianna) Gastan 19 r.
+mom:21,mom,21,Theresia Matula 20,r.,,Theresia Matula 20 r.
+mom:212,mom,212,,,,
+mom:213,mom,213,,,,
+mom:214,mom,214,,,,
+mom:215,mom,215,,,,
+mom:216,mom,216,,,,
+mom:217,mom,217,,,,
+mom:218,mom,218,Joannes,Zitnak,,Joannes Zitnak
+mom:219,mom,219,Catharina,Paldyan,,Catharina Paldyan
+mom:22,mom,22,Stephanus Fassung 23,r.,,Stephanus Fassung 23 r.
+mom:220,mom,220,,,,
+mom:221,mom,221,,,,
+mom:222,mom,222,Josephus Susedka 21,r.,,Josephus Susedka 21 r.
+mom:223,mom,223,Catharina Chatrnuch 20,r.,,Catharina Chatrnuch 20 r.
+mom:224,mom,224,,,,
+mom:225,mom,225,,,,
+mom:226,mom,226,Petrus,Somody,,Petrus Somody
+mom:227,mom,227,Elisabetha,Bodo,,Elisabetha Bodo
+mom:228,mom,228,,,,
+mom:229,mom,229,,,,
+mom:23,mom,23,Maria Bencsics 20,r.,,Maria Bencsics 20 r.
+mom:230,mom,230,Franciscus Köpcsényi 22,r.,,Franciscus Köpcsényi 22 r.
+mom:231,mom,231,Margaritha Vörös 17,r.,,Margaritha Vörös 17 r.
+mom:236,mom,236,Franciscus Išmány 20,r.,,Franciscus Išmány 20 r.
+mom:237,mom,237,Susanna Zsemle 22,r.,,Susanna Zsemle 22 r.
+mom:238,mom,238,Franciscus Patasy 25,r.,,Franciscus Patasy 25 r.
+mom:239,mom,239,Elisabetha Csőrgő 18,r.,,Elisabetha Csőrgő 18 r.
+mom:24,mom,24,Martinus,Gazsó,,Martinus Gazsó
+mom:240,mom,240,Georgius Ács 26,r.,,Georgius Ács 26 r.
+mom:241,mom,241,Catharina Orbán 17,r.,,Catharina Orbán 17 r.
+mom:242,mom,242,Georgius Huszár,21r.,,Georgius Huszár 21r.
+mom:243,mom,243,Elisabetha Peti 19,r.,,Elisabetha Peti 19 r.
+mom:244,mom,244,Joannes Varga 27,r.,,Joannes Varga 27 r.
+mom:245,mom,245,Eva Tóth 20,r.,,Eva Tóth 20 r.
+mom:246,mom,246,Stephanus Hegedüs 23,r.,,Stephanus Hegedüs 23 r.
+mom:247,mom,247,Catharina Egyed 18,r.,,Catharina Egyed 18 r.
+mom:248,mom,248,,,,
+mom:249,mom,249,,,,
+mom:25,mom,25,Anna,Turinics,,Anna Turinics
+mom:250,mom,250,Andreas,Méri,,Andreas Méri
+mom:251,mom,251,Elisabetha,Szabo,,Elisabetha Szabo
+mom:252,mom,252,nob. Emericus Franciscus,Nagy,,nob. Emericus Franciscus Nagy
+mom:253,mom,253,Apollonia Theresia Julianna,Jozan,,Apollonia Theresia Julianna Jozan
+mom:254,mom,254,Franciscus,Toth,,Franciscus Toth
+mom:255,mom,255,Julianna,Cséfalvai,,Julianna Cséfalvai
+mom:256,mom,256,Stephanus,Fekete,,Stephanus Fekete
+mom:257,mom,257,Marina bez,priezviska,,Marina bez priezviska
+mom:26,mom,26,vd. Augustinus Vorlicsek 24 r.,2x,,vd. Augustinus Vorlicsek 24 r. 2x
+mom:260,mom,260,vd. Joannes,Vlczek,,vd. Joannes Vlczek
+mom:261,mom,261,Rosina,Grebeczy,,Rosina Grebeczy
+mom:262,mom,262,Thomas,Vitalos,,Thomas Vitalos
+mom:263,mom,263,Rosina,Bencsics,,Rosina Bencsics
+mom:268,mom,268,Georgius,Hlavaty,,Georgius Hlavaty
+mom:269,mom,269,Ursula,Ribar,,Ursula Ribar
+mom:27,mom,27,Anna Krajcsovics 18,r.,,Anna Krajcsovics 18 r.
+mom:270,mom,270,vd. Josephus Polak,2x,,vd. Josephus Polak 2x
+mom:271,mom,271,Marina,Brsztanovics,,Marina Brsztanovics
+mom:272,mom,272,Joannes,Nadazdy,,Joannes Nadazdy
+mom:273,mom,273,Elisabetha bez,priezviska,,Elisabetha bez priezviska
+mom:274,mom,274,Martinus,Ribar,,Martinus Ribar
+mom:275,mom,275,Eva,Fassunk,,Eva Fassunk
+mom:276,mom,276,Martinus,Bruder,,Martinus Bruder
+mom:277,mom,277,Anna,Fašunk,,Anna Fašunk
+mom:278,mom,278,Andreas,Grebeczy,,Andreas Grebeczy
+mom:279,mom,279,Marina,Benczicz,,Marina Benczicz
+mom:28,mom,28,András Derzsi 26,r.,,András Derzsi 26 r.
+mom:280,mom,280,Michael,Zeman,,Michael Zeman
+mom:281,mom,281,Elisabetha,Prudr,,Elisabetha Prudr
+mom:282,mom,282,Martinus,Fekete,,Martinus Fekete
+mom:283,mom,283,Anna,Ribar,,Anna Ribar
+mom:284,mom,284,Martinus,Bruder,,Martinus Bruder
+mom:285,mom,285,Anna,Fašunk,,Anna Fašunk
+mom:286,mom,286,vd. Jacobus Bednar,2x,,vd. Jacobus Bednar 2x
+mom:287,mom,287,vd. Catharina,Kristofics,,vd. Catharina Kristofics
+mom:288,mom,288,Michael,Zeman,,Michael Zeman
+mom:289,mom,289,Anna,Vitalosz,,Anna Vitalosz
+mom:29,mom,29,Anna Zsigárdi 16,r.,,Anna Zsigárdi 16 r.
+mom:290,mom,290,,,,
+mom:291,mom,291,,,,
+mom:292,mom,292,Andreas,Srna,,Andreas Srna
+mom:293,mom,293,Catharina,Vitaloss,,Catharina Vitaloss
+mom:294,mom,294,,,,
+mom:295,mom,295,,,,
+mom:296,mom,296,Paulus,Fekete,,Paulus Fekete
+mom:297,mom,297,Anna,Pruder,,Anna Pruder
+mom:298,mom,298,Paulus,Javorka,,Paulus Javorka
+mom:299,mom,299,Maria,Orth,,Maria Orth
+mom:3,mom,3,Veronika,Gažová,,Veronika Gažová
+mom:30,mom,30,Gábor,Ács,,Gábor Ács
+mom:300,mom,300,Stephanus,Fekete,,Stephanus Fekete
+mom:301,mom,301,Judith,Hagik,,Judith Hagik
+mom:302,mom,302,Mathias,Nadazdy,,Mathias Nadazdy
+mom:303,mom,303,Anna,Ribar,,Anna Ribar
+mom:304,mom,304,Andreas,Matula,,Andreas Matula
+mom:305,mom,305,Maria,Szrna,,Maria Szrna
+mom:306,mom,306,Franciscus Ziszka 22,r.,,Franciscus Ziszka 22 r.
+mom:307,mom,307,Maria Axamit 20,r.,,Maria Axamit 20 r.
+mom:308,mom,308,Mathias,Nadazdy,,Mathias Nadazdy
+mom:309,mom,309,Catharina,Nadazdy,,Catharina Nadazdy
+mom:31,mom,31,Maria,Gyulai,,Maria Gyulai
+mom:310,mom,310,Martinus,Fassunk,,Martinus Fassunk
+mom:311,mom,311,Juliana,Polak,,Juliana Polak
+mom:312,mom,312,Andreas,Grebeczy,,Andreas Grebeczy
+mom:313,mom,313,Maria,Benczicz,,Maria Benczicz
+mom:314,mom,314,Martinus,Nadazdy,,Martinus Nadazdy
+mom:315,mom,315,Ursula,Fasunk,,Ursula Fasunk
+mom:316,mom,316,Andreas,Srna,,Andreas Srna
+mom:317,mom,317,Catharina,Vitaloss,,Catharina Vitaloss
+mom:318,mom,318,Michael,Meszaricz,,Michael Meszaricz
+mom:319,mom,319,Catharina,Jaslovszky,,Catharina Jaslovszky
+mom:32,mom,32,Joannes,Fekete,,Joannes Fekete
+mom:320,mom,320,Laurentius,Hlavaty,,Laurentius Hlavaty
+mom:321,mom,321,Marina bez,priezviska,,Marina bez priezviska
+mom:322,mom,322,Laurentius,Ribar,,Laurentius Ribar
+mom:323,mom,323,Maria bez,priezviska,,Maria bez priezviska
+mom:324,mom,324,,,,
+mom:325,mom,325,,,,
+mom:326,mom,326,,,,
+mom:327,mom,327,,,,
+mom:328,mom,328,Michaël,Zisska,,Michaël Zisska
+mom:329,mom,329,Maria bez,priezviska,,Maria bez priezviska
+mom:33,mom,33,Dorothea,Kristofits,,Dorothea Kristofits
+mom:330,mom,330,Georgius,Zeman,,Georgius Zeman
+mom:331,mom,331,Eva bez,priezviska,,Eva bez priezviska
+mom:332,mom,332,Martinus,Axamit,,Martinus Axamit
+mom:333,mom,333,Maria Elisabetha bez,priezviska,,Maria Elisabetha bez priezviska
+mom:334,mom,334,Paulus,Vitalosz,,Paulus Vitalosz
+mom:335,mom,335,Dorothea,N.,,Dorothea N.
+mom:336,mom,336,Martinus,Matula,,Martinus Matula
+mom:337,mom,337,Anna,N.,,Anna N.
+mom:338,mom,338,,,,
+mom:339,mom,339,,,,
+mom:34,mom,34,Mathias Nadasdy 19,r.,,Mathias Nadasdy 19 r.
+mom:340,mom,340,,,,
+mom:341,mom,341,,,,
+mom:342,mom,342,,,,
+mom:343,mom,343,,,,
+mom:344,mom,344,Martinus,Antalicz,,Martinus Antalicz
+mom:345,mom,345,Marina,Polak,,Marina Polak
+mom:346,mom,346,Andreas,Faschunk,,Andreas Faschunk
+mom:347,mom,347,Marina,Krisztofficz,,Marina Krisztofficz
+mom:348,mom,348,Joannes,Bajbar,,Joannes Bajbar
+mom:349,mom,349,Marina,Tesar,,Marina Tesar
+mom:35,mom,35,Catharina Zeman 17,r.,,Catharina Zeman 17 r.
+mom:350,mom,350,Michael,Kriszofficz,,Michael Kriszofficz
+mom:351,mom,351,Elisabetha,Balass,,Elisabetha Balass
+mom:352,mom,352,,,,
+mom:353,mom,353,,,,
+mom:354,mom,354,,,,
+mom:355,mom,355,,,,
+mom:356,mom,356,Thomas,Bencsics,,Thomas Bencsics
+mom:357,mom,357,Maria,N.,,Maria N.
+mom:358,mom,358,Thomas,Pruder,,Thomas Pruder
+mom:359,mom,359,Catharina,Zeman,,Catharina Zeman
+mom:36,mom,36,Mathias Zeman 23,r.,,Mathias Zeman 23 r.
+mom:360,mom,360,Thomas,Wlčzek,,Thomas Wlčzek
+mom:361,mom,361,Anna,Krištofficz,,Anna Krištofficz
+mom:362,mom,362,Joannes,Zeman,,Joannes Zeman
+mom:363,mom,363,Anna,Fassunk,,Anna Fassunk
+mom:364,mom,364,,,,
+mom:365,mom,365,,,,
+mom:366,mom,366,Martinus,Fassunk,,Martinus Fassunk
+mom:367,mom,367,Dororthea,Krištofficz,,Dororthea Krištofficz
+mom:368,mom,368,,,,
+mom:369,mom,369,,,,
+mom:37,mom,37,Juliana Fekete 15,r.,,Juliana Fekete 15 r.
+mom:370,mom,370,Josephus,Fassung,,Josephus Fassung
+mom:371,mom,371,Maria,Fassung,,Maria Fassung
+mom:372,mom,372,Josephus,Pruder,,Josephus Pruder
+mom:373,mom,373,Dorothea,Kristoffics,,Dorothea Kristoffics
+mom:374,mom,374,,,,
+mom:375,mom,375,,,,
+mom:376,mom,376,Joanness,Fassung,,Joanness Fassung
+mom:377,mom,377,Anna,Jaborka,,Anna Jaborka
+mom:378,mom,378,Josephus,Fassung,,Josephus Fassung
+mom:379,mom,379,Dorothea,Vitalos,,Dorothea Vitalos
+mom:38,mom,38,Michael Matula 26,r.,,Michael Matula 26 r.
+mom:380,mom,380,Thomas,Zeman,,Thomas Zeman
+mom:381,mom,381,Catharina,Urmanicz,,Catharina Urmanicz
+mom:382,mom,382,Martinus,Pruder,,Martinus Pruder
+mom:383,mom,383,Elisabetha,N.,,Elisabetha N.
+mom:39,mom,39,Rosalia Grebecsy 23,r.,,Rosalia Grebecsy 23 r.
+mom:392,mom,392,,,,
+mom:393,mom,393,,,,
+mom:394,mom,394,,,,
+mom:395,mom,395,,,,
+mom:396,mom,396,,,,
+mom:397,mom,397,,,,
+mom:398,mom,398,Joannes,Bednar,,Joannes Bednar
+mom:399,mom,399,Catharina,Fassung,,Catharina Fassung
+mom:4,mom,4,Ľudovít,Fekete,,Ľudovít Fekete
+mom:40,mom,40,Joannes,Hlavaty,,Joannes Hlavaty
+mom:400,mom,400,Lucas,Turenics,,Lucas Turenics
+mom:4000,mom,4000,,,,
+mom:4001,mom,4001,,,,
+mom:4002,mom,4002,,,,
+mom:4003,mom,4003,,,,
+mom:4008,mom,4008,,,,
+mom:4009,mom,4009,,,,
+mom:401,mom,401,Barbara,Gallovics,,Barbara Gallovics
+mom:4010,mom,4010,,,,
+mom:4011,mom,4011,,,,
+mom:4012,mom,4012,,,,
+mom:4013,mom,4013,,,,
+mom:4014,mom,4014,,,,
+mom:4015,mom,4015,,,,
+mom:4016,mom,4016,,,,
+mom:4017,mom,4017,,,,
+mom:4018,mom,4018,,,,
+mom:4019,mom,4019,,,,
+mom:402,mom,402,,,,
+mom:4020,mom,4020,,,,
+mom:4021,mom,4021,,,,
+mom:4022,mom,4022,,,,
+mom:4023,mom,4023,,,,
+mom:403,mom,403,,,,
+mom:4032,mom,4032,,,,
+mom:4033,mom,4033,,,,
+mom:4034,mom,4034,,,,
+mom:4035,mom,4035,,,,
+mom:4036,mom,4036,,,,
+mom:4037,mom,4037,,,,
+mom:4038,mom,4038,,,,
+mom:4039,mom,4039,,,,
+mom:404,mom,404,Thomas,Jendek,,Thomas Jendek
+mom:405,mom,405,Maria,Sobota,,Maria Sobota
+mom:406,mom,406,,,,
+mom:407,mom,407,,,,
+mom:4072,mom,4072,,,,
+mom:4073,mom,4073,,,,
+mom:4074,mom,4074,,,,
+mom:4075,mom,4075,,,,
+mom:4076,mom,4076,,,,
+mom:4077,mom,4077,,,,
+mom:4078,mom,4078,,,,
+mom:4079,mom,4079,,,,
+mom:408,mom,408,,,,
+mom:4080,mom,4080,,,,
+mom:4081,mom,4081,,,,
+mom:4082,mom,4082,,,,
+mom:4083,mom,4083,,,,
+mom:4088,mom,4088,,,,
+mom:4089,mom,4089,,,,
+mom:409,mom,409,,,,
+mom:4090,mom,4090,,,,
+mom:4091,mom,4091,,,,
+mom:41,mom,41,Dorothea,Zisska,,Dorothea Zisska
+mom:410,mom,410,Martinus,Safranik,,Martinus Safranik
+mom:411,mom,411,Marina,M(l)inarovicz,,Marina M(l)inarovicz
+mom:412,mom,412,Mathias,Polak,,Mathias Polak
+mom:413,mom,413,Anna,Krivak,,Anna Krivak
+mom:414,mom,414,Josephus,Kastan,,Josephus Kastan
+mom:415,mom,415,Anna,Jaiczay,,Anna Jaiczay
+mom:42,mom,42,Stephanus,Matula,,Stephanus Matula
+mom:43,mom,43,Maria,Antalicz,,Maria Antalicz
+mom:436,mom,436,Stephanus,Žitnak,,Stephanus Žitnak
+mom:437,mom,437,Marina,Sestak,,Marina Sestak
+mom:438,mom,438,Joannes,Paldyan,,Joannes Paldyan
+mom:439,mom,439,Marina,Reznak,,Marina Reznak
+mom:44,mom,44,Martinus,Fassung,,Martinus Fassung
+mom:444,mom,444,Andreas,Susedko,,Andreas Susedko
+mom:445,mom,445,Helena,Hanik,,Helena Hanik
+mom:446,mom,446,Georgius,Chatrni,,Georgius Chatrni
+mom:447,mom,447,Anna,Magernik,,Anna Magernik
+mom:45,mom,45,Theresia,Vlcsek,,Theresia Vlcsek
+mom:452,mom,452,,,,
+mom:453,mom,453,,,,
+mom:454,mom,454,Joannes,Bodo,,Joannes Bodo
+mom:455,mom,455,Elisabetha,Groff,,Elisabetha Groff
+mom:46,mom,46,Josephus,Bencsics,,Josephus Bencsics
+mom:460,mom,460,,,,
+mom:461,mom,461,,,,
+mom:462,mom,462,Michael,Vörös,,Michael Vörös
+mom:463,mom,463,Maria,Vida,,Maria Vida
+mom:47,mom,47,Maria,Fassung,,Maria Fassung
+mom:472,mom,472,,,,
+mom:473,mom,473,,,,
+mom:474,mom,474,Petrus,Zsemlye,,Petrus Zsemlye
+mom:475,mom,475,Margaretha,Josa,,Margaretha Josa
+mom:476,mom,476,Franciscus,Patasi,,Franciscus Patasi
+mom:477,mom,477,Helena,Bodo,,Helena Bodo
+mom:478,mom,478,Joannes,Csörghö,,Joannes Csörghö
+mom:479,mom,479,Maria,Fehir,,Maria Fehir
+mom:48,mom,48,Josephus,Gazsó,,Josephus Gazsó
+mom:480,mom,480,,,,
+mom:481,mom,481,,,,
+mom:482,mom,482,Georgius,Orbán,,Georgius Orbán
+mom:483,mom,483,Helena,Sebőházi,,Helena Sebőházi
+mom:484,mom,484,Joannes Huszár 24,r.,,Joannes Huszár 24 r.
+mom:485,mom,485,Julianna,Póczik,,Julianna Póczik
+mom:486,mom,486,Joannes,Peti,,Joannes Peti
+mom:487,mom,487,Catharina,Gosztony,,Catharina Gosztony
+mom:488,mom,488,,,,
+mom:489,mom,489,,,,
+mom:49,mom,49,Anna,Zeman,,Anna Zeman
+mom:490,mom,490,,,,
+mom:491,mom,491,,,,
+mom:492,mom,492,,,,
+mom:493,mom,493,,,,
+mom:494,mom,494,Franciscus Egyed 25,r.,,Franciscus Egyed 25 r.
+mom:495,mom,495,Sophia Fabri Tsaki 16,r.,,Sophia Fabri Tsaki 16 r.
+mom:5,mom,5,Mária,Hlavatá,,Mária Hlavatá
+mom:50,mom,50,Joannes,Turinics,,Joannes Turinics
+mom:500,mom,500,Blasius Meri 26,r.,,Blasius Meri 26 r.
+mom:501,mom,501,Anna Maria Nagy 23,r.,,Anna Maria Nagy 23 r.
+mom:502,mom,502,Stephanus,Szabo,,Stephanus Szabo
+mom:503,mom,503,Anna,Varga,,Anna Varga
+mom:504,mom,504,nob. Franciscus Nagy 28 r.,2x,,nob. Franciscus Nagy 28 r. 2x
+mom:505,mom,505,vd. Marianna Bittó 28,r.,,vd. Marianna Bittó 28 r.
+mom:506,mom,506,Stephanus,Jozan,,Stephanus Jozan
+mom:507,mom,507,Anna,Balabás,,Anna Balabás
+mom:508,mom,508,Petrus Toth,2x,,Petrus Toth 2x
+mom:509,mom,509,vd. Anna,Bódis,,vd. Anna Bódis
+mom:51,mom,51,Christina,Pokorni,,Christina Pokorni
+mom:510,mom,510,nob. Joannes Cséffalvaj 23,r.,,nob. Joannes Cséffalvaj 23 r.
+mom:511,mom,511,nob. Theresia Cséffalvaj 21,r.,,nob. Theresia Cséffalvaj 21 r.
+mom:52,mom,52,Joannes,Vorlitsek,,Joannes Vorlitsek
+mom:520,mom,520,,,,
+mom:521,mom,521,,,,
+mom:522,mom,522,,,,
+mom:523,mom,523,,,,
+mom:524,mom,524,Michal,Vitalos,,Michal Vitalos
+mom:525,mom,525,Catharina,N.,,Catharina N.
+mom:526,mom,526,Thomas,Bencsics,,Thomas Bencsics
+mom:527,mom,527,Catharina,N.,,Catharina N.
+mom:53,mom,53,Theresia,Hermonn,,Theresia Hermonn
+mom:536,mom,536,Laurentius,Hlavaty,,Laurentius Hlavaty
+mom:537,mom,537,Marina bez,priezviska,,Marina bez priezviska
+mom:538,mom,538,Laurentius,Ribar,,Laurentius Ribar
+mom:539,mom,539,Maria bez,priezviska,,Maria bez priezviska
+mom:54,mom,54,Josephus,Krajcs(ir)ovits,,Josephus Krajcs(ir)ovits
+mom:540,mom,540,Jacobus,Polak,,Jacobus Polak
+mom:541,mom,541,Catharina,Fekete,,Catharina Fekete
+mom:542,mom,542,Martinus,Brsztanovics,,Martinus Brsztanovics
+mom:543,mom,543,Marina,Pruder,,Marina Pruder
+mom:55,mom,55,Elisabetha,Varga,,Elisabetha Varga
+mom:552,mom,552,Michael,Bruder,,Michael Bruder
+mom:553,mom,553,Marina,Fekete,,Marina Fekete
+mom:554,mom,554,Andreas,Fassunk,,Andreas Fassunk
+mom:555,mom,555,Catharina,Fassunk,,Catharina Fassunk
+mom:556,mom,556,,,,
+mom:557,mom,557,,,,
+mom:558,mom,558,,,,
+mom:559,mom,559,,,,
+mom:56,mom,56,Joannes,Derži,,Joannes Derži
+mom:560,mom,560,Thomas,Zeman,,Thomas Zeman
+mom:561,mom,561,Catharina,Urmanicz,,Catharina Urmanicz
+mom:562,mom,562,Martinus,Pruder,,Martinus Pruder
+mom:563,mom,563,Elisabetha,N.,,Elisabetha N.
+mom:564,mom,564,Michael,Fekete,,Michael Fekete
+mom:565,mom,565,Catharina,Vitalos,,Catharina Vitalos
+mom:566,mom,566,Martinus,Ribar,,Martinus Ribar
+mom:567,mom,567,Eva,Fassunk,,Eva Fassunk
+mom:57,mom,57,Theresia,Csiba,,Theresia Csiba
+mom:572,mom,572,,,,
+mom:573,mom,573,,,,
+mom:574,mom,574,Michael,Kristofics,,Michael Kristofics
+mom:575,mom,575,Maria,N.,,Maria N.
+mom:576,mom,576,,,,
+mom:577,mom,577,,,,
+mom:578,mom,578,,,,
+mom:579,mom,579,,,,
+mom:58,mom,58,vd. Franciscus,Zsigardi,,vd. Franciscus Zsigardi
+mom:584,mom,584,Josephus,Srna,,Josephus Srna
+mom:585,mom,585,Eva,Bencsics,,Eva Bencsics
+mom:586,mom,586,Paulus,Vitalosz,,Paulus Vitalosz
+mom:587,mom,587,Dorothea,N.,,Dorothea N.
+mom:59,mom,59,vd. Marcella,Ismán,,vd. Marcella Ismán
+mom:592,mom,592,Mathias,Fekete,,Mathias Fekete
+mom:593,mom,593,Anna,Vitalosz,,Anna Vitalosz
+mom:594,mom,594,,,,
+mom:595,mom,595,,,,
+mom:596,mom,596,Ladislaus,Javorka,,Ladislaus Javorka
+mom:597,mom,597,Anna,N.,,Anna N.
+mom:598,mom,598,Joannes,Ortt,,Joannes Ortt
+mom:599,mom,599,vd. Catharina,N.,,vd. Catharina N.
+mom:6,mom,6,Jozef,Gažo,,Jozef Gažo
+mom:60,mom,60,vd. Antal Ács 31 r.,2x,,vd. Antal Ács 31 r. 2x
+mom:600,mom,600,Michael,Fekete,,Michael Fekete
+mom:601,mom,601,Catharina,Vitalos,,Catharina Vitalos
+mom:602,mom,602,,,,
+mom:603,mom,603,,,,
+mom:604,mom,604,Joannes,Nadazdy,,Joannes Nadazdy
+mom:605,mom,605,Elisabetha,N.,,Elisabetha N.
+mom:606,mom,606,,,,
+mom:607,mom,607,,,,
+mom:608,mom,608,Martinus,Matula,,Martinus Matula
+mom:609,mom,609,Anna,N.,,Anna N.
+mom:61,mom,61,Anna Varga 19,r.,,Anna Varga 19 r.
+mom:610,mom,610,Josephus,Szrna,,Josephus Szrna
+mom:611,mom,611,Eva,Benczicz,,Eva Benczicz
+mom:612,mom,612,Thomas,Ziszka,,Thomas Ziszka
+mom:613,mom,613,Marina,Zeman,,Marina Zeman
+mom:614,mom,614,Georgius,Axamit,,Georgius Axamit
+mom:615,mom,615,Marina,Vitalosz,,Marina Vitalosz
+mom:616,mom,616,Martinus,Nadazdy,,Martinus Nadazdy
+mom:617,mom,617,Elisabetha,N.,,Elisabetha N.
+mom:618,mom,618,Paulus,Nadazdy,,Paulus Nadazdy
+mom:619,mom,619,Catharina,Mesarycz,,Catharina Mesarycz
+mom:62,mom,62,Mihály Gyulai 27,r.,,Mihály Gyulai 27 r.
+mom:620,mom,620,Josephus,Fassung,,Josephus Fassung
+mom:621,mom,621,Dorothea,Vitalos,,Dorothea Vitalos
+mom:622,mom,622,vd. Josephus,Polak,,vd. Josephus Polak
+mom:623,mom,623,Marina,Takacs,,Marina Takacs
+mom:624,mom,624,,,,
+mom:625,mom,625,,,,
+mom:626,mom,626,,,,
+mom:627,mom,627,,,,
+mom:628,mom,628,Thomas,Nadazdy,,Thomas Nadazdy
+mom:629,mom,629,Elisabetha,N.,,Elisabetha N.
+mom:63,mom,63,Victoria Nagy 21,r.,,Victoria Nagy 21 r.
+mom:630,mom,630,Paulus,Fassung,,Paulus Fassung
+mom:631,mom,631,Marina,N.,,Marina N.
+mom:632,mom,632,Josephus,Srna,,Josephus Srna
+mom:633,mom,633,Eva,Bencsics,,Eva Bencsics
+mom:634,mom,634,Paulus,Vitalosz,,Paulus Vitalosz
+mom:635,mom,635,Dorothea,N.,,Dorothea N.
+mom:636,mom,636,Michael,Meszaricz,,Michael Meszaricz
+mom:637,mom,637,Anna,Bariss,,Anna Bariss
+mom:638,mom,638,,,,
+mom:639,mom,639,,,,
+mom:64,mom,64,Lucas,Fekete,,Lucas Fekete
+mom:65,mom,65,Anna,Valcsek,,Anna Valcsek
+mom:66,mom,66,Stephanus,Krisstofics,,Stephanus Krisstofics
+mom:668,mom,668,,,,
+mom:669,mom,669,,,,
+mom:67,mom,67,Maria,Hlavaty,,Maria Hlavaty
+mom:670,mom,670,,,,
+mom:671,mom,671,,,,
+mom:672,mom,672,,,,
+mom:673,mom,673,,,,
+mom:674,mom,674,,,,
+mom:675,mom,675,,,,
+mom:68,mom,68,Mathias,Nadassdy,,Mathias Nadassdy
+mom:688,mom,688,,,,
+mom:689,mom,689,,,,
+mom:69,mom,69,Maria Prudr 18,r.,,Maria Prudr 18 r.
+mom:690,mom,690,,,,
+mom:691,mom,691,,,,
+mom:692,mom,692,,,,
+mom:693,mom,693,,,,
+mom:694,mom,694,,,,
+mom:695,mom,695,,,,
+mom:696,mom,696,,,,
+mom:697,mom,697,,,,
+mom:698,mom,698,,,,
+mom:699,mom,699,,,,
+mom:7,mom,7,Helena,Derzsiová,,Helena Derzsiová
+mom:70,mom,70,Martinus,Zeman,,Martinus Zeman
+mom:700,mom,700,,,,
+mom:701,mom,701,,,,
+mom:702,mom,702,Mathias,Balass,,Mathias Balass
+mom:703,mom,703,Elisabetha,N.,,Elisabetha N.
+mom:71,mom,71,Maria,Prudr,,Maria Prudr
+mom:712,mom,712,,,,
+mom:713,mom,713,,,,
+mom:714,mom,714,,,,
+mom:715,mom,715,,,,
+mom:716,mom,716,,,,
+mom:717,mom,717,,,,
+mom:718,mom,718,,,,
+mom:719,mom,719,,,,
+mom:72,mom,72,Joannes,Zeman,,Joannes Zeman
+mom:720,mom,720,vd. Michael Vlcsek,2x,,vd. Michael Vlcsek 2x
+mom:721,mom,721,vd. Helena,N.,,vd. Helena N.
+mom:722,mom,722,,,,
+mom:723,mom,723,,,,
+mom:724,mom,724,Michael,Zeman,,Michael Zeman
+mom:725,mom,725,Marina,Tessar,,Marina Tessar
+mom:726,mom,726,Andreas,Fassunk,,Andreas Fassunk
+mom:727,mom,727,Catharina,Fassunk,,Catharina Fassunk
+mom:73,mom,73,Catharina,Szrna,,Catharina Szrna
+mom:732,mom,732,Georgius,Fassung,,Georgius Fassung
+mom:733,mom,733,Catharina,Hlavaty,,Catharina Hlavaty
+mom:734,mom,734,,,,
+mom:735,mom,735,,,,
+mom:74,mom,74,Joannes,Fekete,,Joannes Fekete
+mom:740,mom,740,,,,
+mom:741,mom,741,,,,
+mom:742,mom,742,,,,
+mom:743,mom,743,,,,
+mom:744,mom,744,,,,
+mom:745,mom,745,,,,
+mom:746,mom,746,,,,
+mom:747,mom,747,,,,
+mom:75,mom,75,Anna,Fekete,,Anna Fekete
+mom:752,mom,752,Martinus,Fassung,,Martinus Fassung
+mom:753,mom,753,Maria,N.,,Maria N.
+mom:754,mom,754,,,,
+mom:755,mom,755,,,,
+mom:756,mom,756,,,,
+mom:757,mom,757,,,,
+mom:758,mom,758,Paulus,Vitalosz,,Paulus Vitalosz
+mom:759,mom,759,Dorothea,N.,,Dorothea N.
+mom:76,mom,76,Mathias,Matula,,Mathias Matula
+mom:760,mom,760,Martinus,Zeman,,Martinus Zeman
+mom:761,mom,761,Maria,N.,,Maria N.
+mom:762,mom,762,,,,
+mom:763,mom,763,,,,
+mom:764,mom,764,,,,
+mom:765,mom,765,,,,
+mom:766,mom,766,,,,
+mom:767,mom,767,,,,
+mom:77,mom,77,Maria,Nadasdy,,Maria Nadasdy
+mom:78,mom,78,Lucas,Grebecsy,,Lucas Grebecsy
+mom:79,mom,79,Anna,Szrna,,Anna Szrna
+mom:796,mom,796,,,,
+mom:797,mom,797,,,,
+mom:798,mom,798,,,,
+mom:799,mom,799,,,,
+mom:8,mom,8,Jan Fekete 26,r.,,Jan Fekete 26 r.
+mom:80,mom,80,Thomas,Hlavaty,,Thomas Hlavaty
+mom:800,mom,800,Joannes,Turenics,,Joannes Turenics
+mom:801,mom,801,Anna,Pazitni,,Anna Pazitni
+mom:802,mom,802,,,,
+mom:803,mom,803,,,,
+mom:808,mom,808,,,,
+mom:809,mom,809,,,,
+mom:81,mom,81,Marina,Krisstofics,,Marina Krisstofics
+mom:810,mom,810,Martinus,Sobota,,Martinus Sobota
+mom:811,mom,811,Elisabetha,Kizka,,Elisabetha Kizka
+mom:82,mom,82,Franciscus Ziszka 22,r.,,Franciscus Ziszka 22 r.
+mom:820,mom,820,Stephanus,Safranik,,Stephanus Safranik
+mom:821,mom,821,Dorothea,Benko,,Dorothea Benko
+mom:822,mom,822,Joannes,Mlinarovicz,,Joannes Mlinarovicz
+mom:823,mom,823,Anna,Machmat,,Anna Machmat
+mom:824,mom,824,,,,
+mom:825,mom,825,,,,
+mom:826,mom,826,Joannes,Krivak,,Joannes Krivak
+mom:827,mom,827,Dorothea,Cvitnicz,,Dorothea Cvitnicz
+mom:828,mom,828,,,,
+mom:829,mom,829,,,,
+mom:83,mom,83,Marina Axamit 20,r.,,Marina Axamit 20 r.
+mom:830,mom,830,Georgius,Jaice,,Georgius Jaice
+mom:831,mom,831,Helena,Mackowicz,,Helena Mackowicz
+mom:84,mom,84,Josephus,Matula,,Josephus Matula
+mom:85,mom,85,Orsula,Ziška,,Orsula Ziška
+mom:86,mom,86,Matthias,Antalicz,,Matthias Antalicz
+mom:87,mom,87,Maria,Bajbar,,Maria Bajbar
+mom:872,mom,872,Joannes,Žitnak,,Joannes Žitnak
+mom:873,mom,873,Catharina,N.,,Catharina N.
+mom:874,mom,874,,,,
+mom:875,mom,875,,,,
+mom:876,mom,876,,,,
+mom:877,mom,877,,,,
+mom:878,mom,878,,,,
+mom:879,mom,879,,,,
+mom:88,mom,88,Georgius,Fassung,,Georgius Fassung
+mom:888,mom,888,,,,
+mom:889,mom,889,,,,
+mom:89,mom,89,Dorothea,Bencsics,,Dorothea Bencsics
+mom:890,mom,890,,,,
+mom:891,mom,891,,,,
+mom:892,mom,892,Matthias,Chatrni(uch),,Matthias Chatrni(uch)
+mom:893,mom,893,Dorothea,Zebrakova,,Dorothea Zebrakova
+mom:894,mom,894,Joannes,Magernik,,Joannes Magernik
+mom:895,mom,895,Catharina Rakoczy,Slahucska,,Catharina Rakoczy Slahucska
+mom:9,mom,9,Theresia Zemann 20,r.,,Theresia Zemann 20 r.
+mom:90,mom,90,Joannes,Vlcsek,,Joannes Vlcsek
+mom:908,mom,908,,,,
+mom:909,mom,909,,,,
+mom:91,mom,91,Maria,Bencsics,,Maria Bencsics
+mom:910,mom,910,,,,
+mom:911,mom,911,,,,
+mom:92,mom,92,Paulus,Bencsics,,Paulus Bencsics
+mom:924,mom,924,,,,
+mom:925,mom,925,,,,
+mom:926,mom,926,Stephanus,Vida,,Stephanus Vida
+mom:927,mom,927,Elisabetha,Fenes,,Elisabetha Fenes
+mom:93,mom,93,Anna,Prudr,,Anna Prudr
+mom:94,mom,94,Joannes,Fassung,,Joannes Fassung
+mom:948,mom,948,,,,
+mom:949,mom,949,,,,
+mom:95,mom,95,Elisabetha,Zeman,,Elisabetha Zeman
+mom:950,mom,950,Joannes,Josa,,Joannes Josa
+mom:951,mom,951,Catharina,Veres,,Catharina Veres
+mom:952,mom,952,,,,
+mom:953,mom,953,,,,
+mom:954,mom,954,Joannes,Bodo,,Joannes Bodo
+mom:955,mom,955,Elisabetha,Grof,,Elisabetha Grof
+mom:956,mom,956,Paulus,Csörghö,,Paulus Csörghö
+mom:957,mom,957,Catharina,Halász,,Catharina Halász
+mom:958,mom,958,,,,
+mom:959,mom,959,,,,
+mom:96,mom,96,,,,
+mom:964,mom,964,Georgius,Orbán,,Georgius Orbán
+mom:965,mom,965,Ursula,Bögödy,,Ursula Bögödy
+mom:966,mom,966,,,,
+mom:967,mom,967,,,,
+mom:968,mom,968,,,,
+mom:969,mom,969,,,,
+mom:97,mom,97,,,,
+mom:970,mom,970,,,,
+mom:971,mom,971,,,,
+mom:972,mom,972,,,,
+mom:973,mom,973,,,,
+mom:974,mom,974,,,,
+mom:975,mom,975,,,,
+mom:98,mom,98,Lucas,Zeman,,Lucas Zeman
+mom:988,mom,988,,,,
+mom:989,mom,989,,,,
+mom:99,mom,99,Maria,Bajbar,,Maria Bajbar
+mom:990,mom,990,,,,
+mom:991,mom,991,,,,

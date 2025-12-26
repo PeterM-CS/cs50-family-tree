@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}People | Family Tree{% endblock %}
+
+{% block content %}
+<div class="card">
+  <div class="header-row">
+    <h2>People</h2>
+
+    <form class="search" method="get" action="/people">
+      <input type="text" name="q" placeholder="Search by first or last name..." value="{{ q }}">
+      <button class="button" type="submit">Search</button>
+      {% if q %}
+        <a class="button secondary" href="/people">Clear</a>
+      {% endif %}
+    </form>
+  </div>
+
+  <p class="muted">
+    Showing up to 200 results{% if q %} for <strong>{{ q }}</strong>{% endif %}.
+  </p>
+
+  <ul class="list">
+    {% for pid, side, doc_id, first, last in rows %}
+      {% set name = (first ~ " " ~ last).strip() %}
+      <li class="list-item">
+        <a href="/person/{{ pid }}">{{ name if name else "(Unknown)" }}</a>
+        <span class="tag">{{ side }} #{{ doc_id }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}
