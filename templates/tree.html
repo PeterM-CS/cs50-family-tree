@@ -1,0 +1,27 @@
+{%extends "base.html"%}
+{%block title%}Family Trees PDF {%endblock%}
+
+
+{%block content%}
+<div class="card">
+  <h2>Family Trees (PDF)</h2>
+  <p class="muted">
+    Click a button to open the full family tree in a new tab.
+  </p>
+
+  <div class="grid">
+    <div class="stat">
+      <h3>Father’s side</h3>
+      <a class="button" href="{{ url_for('static', filename='tree_dad.pdf') }}" target="_blank">
+        Open PDF
+      </a>
+    </div>
+    <div class="stat">
+      <h3>Mother’s side</h3>
+      <a class="button" href="{{ url_for('static', filename='tree_mom.pdf') }}" target="_blank">
+        Open PDF
+      </a>
+    </div>
+  </div>
+</div>
+{%endblock%}

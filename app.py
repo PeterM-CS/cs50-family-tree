@@ -162,6 +162,50 @@ def person_page(person_id):
     html += "<p><a href='/people'>← Back to people</a></p>"
     return html
 
+@app.route("/stats")
+def stats():
+    conn = get_db()
+    cur = conn.cursor()
+    
+    cur.execute("SELECT COUNT(*) FROM people")
+    total_people = cur.fetchone()[0]
+
+    cur.execute("SELECT COUNT(*) FROM events")
+    total_events = cur.fetchone()[0]
+
+    cur.execute(""" SELECT type, COUNT(*) AS c
+        FROM events
+        GROUP BY type
+        ORDER BY c DESC
+    """)
+
+    events_by_type = cur.fetchall()
+
+    cur.execute("""
+        SELECT (year/10)*10 AS decade, COUNT(*) AS c
+        FROM events
+        WHERE type = 'BIRTH' AND year IS NOT NULL
+        GROUP BY decade
+        ORDER BY c DESC
+        LIMIT 1
+    """)
+    top_decade_row = cur.fetchone()
+    top_birth_decade = top_decade_row[0] if top_decade_row else None
+    top_birth_decade_count = top_decade_row[1] if top_decade_row else None
+    conn.close()
+
+    return render_template("stats.html",
+        total_people=total_people,
+        total_events=total_events,
+        events_by_type=events_by_type,
+        top_birth_decade=top_birth_decade,
+        top_birth_decade_count=top_birth_decade_count
+    )
+
+@app.route("/tree")
+def tree():
+    return render_template("tree.html")
+
 if __name__ == "__main__":
     print("Starting Flask...")
     app.run(debug=True)
