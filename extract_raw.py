@@ -16,7 +16,7 @@ def normalize(text: str) -> str:
     """Collapse whitespace and trim ends so matching/parsing is more reliable."""
     return re.sub(r"\s+", " ", text).strip()
 
-def extract_one(side: str, source_path: Path):
+def extract_one(side: str, source_path: Path): # parts of this function were made with AI, edited by me and understood by me
     """Extract couple blocks from one docx and write raw CSV outputs."""
     if not source_path.exists():
         raise FileNotFoundError(f"Source file not found: {source_path}")
